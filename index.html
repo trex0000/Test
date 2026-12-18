@@ -6,117 +6,143 @@
 <title>English Entrance Exam Practice</title>
 <meta name="description" content="ฝึกทำข้อสอบภาษาอังกฤษสอบเข้า ระดับ A1–B2: Conversation, Reading, Cloze, Error">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f6fb;--card:#fff;--text:#1d2433;--muted:#667085;--line:#e3e8f2;--pri:#4f46e5;--pri2:#eef0ff;--ok:#16a34a;--okbg:#e8f8ee;--bad:#dc2626;--badbg:#fdecec;--warn:#d97706;--warnbg:#fff4e0;--shadow:0 2px 10px rgba(30,40,80,.07)}
-:root[data-theme=dark]{--bg:#0f1320;--card:#181d2e;--text:#e8ecf7;--muted:#98a2b8;--line:#2a3148;--pri:#818cf8;--pri2:#23284a;--ok:#4ade80;--okbg:#12301f;--bad:#f87171;--badbg:#3a1a1d;--warn:#fbbf24;--warnbg:#3a2d12;--shadow:none}
+:root{--bg:#eef2fa;--grid:rgba(36,71,214,.06);--card:#fff;--text:#14213d;--muted:#5b6785;--line:#d3dcee;--pri:#2447d6;--pri2:#e8edff;--ok:#0f8a4f;--okbg:#e3f6ec;--bad:#d62839;--badbg:#fde8ea;--warn:#a85f00;--warnbg:#fff3d6;--hl:#ffd84d;--ink:#2447d6;--navy:#14213d;--sh:rgba(20,33,61,.10);--fd:Prompt,"IBM Plex Sans Thai",system-ui,sans-serif;--fb:"IBM Plex Sans Thai",Sarabun,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=dark]{--bg:#0c1224;--grid:rgba(140,160,255,.06);--card:#151c33;--text:#e9edfa;--muted:#9aa5c4;--line:#2a3354;--pri:#8ea2ff;--pri2:#212a52;--ok:#4ade80;--okbg:#12301f;--bad:#ff7b88;--badbg:#3a1a20;--warn:#fbbf24;--warnbg:#3a2d12;--hl:#ffd84d;--navy:#0a0f1f;--sh:rgba(0,0,0,.35)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Sarabun,"Noto Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px;color:var(--text);font-family:var(--fb);font-size:17px;line-height:1.65}
 a{color:var(--pri);text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
-header.top{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 18px}
-header.top .logo{font-weight:700;font-size:1.1rem;color:var(--pri)}
+:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+header.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 20px}
+header.top .logo{font-family:var(--fd);font-weight:700;font-size:1.1rem;color:#fff;letter-spacing:.2px}
 header.top nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
-.btn{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:10px;font-weight:500;transition:.15s}
+header.top .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+header.top .btn:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff}
+.btn{display:inline-block;border:1.5px solid var(--line);background:var(--card);padding:8px 16px;border-radius:8px;font-weight:500;line-height:1.4;transition:background .15s,border-color .15s}
 .btn:hover{border-color:var(--pri);color:var(--pri)}
-.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
-.btn.pri:hover{filter:brightness(1.08);color:#fff}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:600}
+:root[data-theme=dark] .btn.pri{color:#0c1224}
+.btn.pri:hover{filter:brightness(1.1);color:#fff}
+:root[data-theme=dark] .btn.pri:hover{color:#0c1224}
 .btn.danger{color:var(--bad)}
-.btn.sm{padding:4px 10px;font-size:.88rem}
+.btn.sm{padding:4px 11px;font-size:.9rem}
 .btn:disabled{opacity:.45;cursor:not-allowed}
-main{max-width:1100px;margin:0 auto;padding:22px 16px 90px}
-h1{font-size:1.7rem;margin:.2em 0}
-h2{font-size:1.25rem;margin:1.2em 0 .5em}
+main{max-width:1100px;margin:0 auto;padding:22px 16px 100px}
+h1,h2,h3{font-family:var(--fd);line-height:1.25}
+h1{font-size:1.8rem;margin:.3em 0;font-weight:700}
+h2{font-size:1.3rem;margin:1.4em 0 .5em;font-weight:600}
 .sub{color:var(--muted)}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
-.card h3{margin:.1em 0;font-size:1.2rem}
-.cat-ico{font-size:2rem}
-.stat{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0;color:var(--muted);font-size:.92rem}
-.stat b{color:var(--text)}
-.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden}
-.bar>i{display:block;height:100%;background:var(--pri)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:18px 20px;box-shadow:4px 4px 0 var(--sh)}
+.card h3{margin:.1em 0 .3em;font-size:1.25rem;font-weight:600}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:14px 0 30px}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.12;margin:0 0 .35em;font-weight:700;letter-spacing:-.5px}
+.hero p{max-width:34em;font-size:1.08rem;margin:0}
+.sheet{background:var(--card);border:1.5px solid var(--text);border-radius:6px;padding:16px 18px 14px;transform:rotate(2deg);box-shadow:7px 7px 0 var(--sh);max-width:290px;justify-self:center;font-family:var(--fd)}
+.sheet .st{font-size:.82rem;color:var(--muted);border-bottom:1.5px dashed var(--line);padding-bottom:6px;margin-bottom:8px;display:flex;justify-content:space-between}
+.omr{display:flex;align-items:center;gap:9px;margin:7px 0}
+.omr b{width:20px;text-align:right;font-weight:500;color:var(--muted);font-size:.9rem}
+.omr i{width:26px;height:26px;border:1.8px solid var(--muted);border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.72rem;color:var(--muted)}
+.omr i.f{background:var(--text);border-color:var(--text);color:transparent}
+.omr i.r{border-color:var(--bad);color:var(--bad);font-weight:700}
+.book{border-left:10px solid var(--ink)}
+.book h3{color:var(--ink)}
+:root[data-theme=dark] .book h3{color:var(--text)}
+.cat-ico{font-size:1.8rem;line-height:1}
+.stat{display:flex;gap:6px 16px;flex-wrap:wrap;margin:10px 0;color:var(--muted);font-size:.93rem}
+.stat b{color:var(--text);font-weight:600}
+.bar{height:8px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--ink,var(--pri))}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.badge{display:inline-block;font-size:.75rem;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--pri2);color:var(--pri)}
-.lv-A1{background:#e0f7ea;color:#0f7a3a}.lv-A2{background:#e3f2ff;color:#1565c0}.lv-B1{background:#fff1da;color:#b36100}.lv-B2{background:#fde4ea;color:#b4233f}
+.badge{display:inline-block;font-family:var(--fd);font-size:.75rem;font-weight:600;padding:0 8px;border-radius:4px;background:var(--pri2);color:var(--pri);line-height:1.7}
+.lv-A1{background:#d9f3e4;color:#0b6b36}.lv-A2{background:#dcecff;color:#14509e}.lv-B1{background:#ffe9c2;color:#8f5000}.lv-B2{background:#fcdbe3;color:#a31d3a}
 :root[data-theme=dark] .lv-A1{background:#12301f;color:#7ee2a2}:root[data-theme=dark] .lv-A2{background:#122a44;color:#8cc4ff}:root[data-theme=dark] .lv-B1{background:#3a2d12;color:#fbbf24}:root[data-theme=dark] .lv-B2{background:#3a1a24;color:#fb93a8}
-.notice{background:var(--warnbg);border:1px solid var(--warn);border-radius:12px;padding:12px 16px;margin:14px 0}
-.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.notice{background:var(--warnbg);border:1.5px solid var(--warn);border-radius:8px;padding:12px 16px;margin:14px 0}
+.q{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0}
 .q .qh{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap}
-.q .qh .no{font-weight:700}
+.q .qh .no{font-family:var(--fd);font-weight:700;font-size:1.05rem}
 .q .qh .sp{margin-left:auto}
-.star{border:0;background:none;font-size:1.25rem;line-height:1;padding:2px 6px}
-.star.on{color:#f59e0b}
-.qtext{font-size:1.08rem;margin:6px 0 10px;white-space:pre-line}
-.dlg{margin:6px 0 10px;display:flex;flex-direction:column;gap:6px}
-.dlg .ln{background:var(--pri2);border-radius:12px;padding:7px 12px;max-width:92%}
-.dlg .ln.r{align-self:flex-end;background:var(--card);border:1px solid var(--line)}
-.dlg .who{font-weight:700;color:var(--pri);margin-right:6px}
-.blank{display:inline-block;min-width:70px;border-bottom:2px solid var(--pri);text-align:center;color:var(--pri);font-weight:700}
-.errq{font-size:1.15rem;margin:8px 0 6px;line-height:2}
-.errq u{text-decoration-thickness:2px;text-underline-offset:4px;font-weight:500}
-.errq .lab{display:inline-block;font-size:.68rem;font-weight:700;background:var(--pri);color:#fff;border-radius:6px;padding:0 5px;margin:0 3px 0 6px;vertical-align:middle;line-height:1.5}
-.hint{color:var(--muted);font-size:.88rem;margin-bottom:8px}
-.opts{display:grid;gap:8px;margin-top:6px}
-.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;transition:.12s}
-.opt:hover:not([disabled]){border-color:var(--pri);background:var(--pri2)}
-.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;background:var(--pri2);color:var(--pri);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
-.opt.sel{border-color:var(--pri);background:var(--pri2)}
-.opt.sel .lt{background:var(--pri);color:#fff}
-.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .lt{background:var(--ok);color:#fff}
-.opt.bad{border-color:var(--bad);background:var(--badbg)}.opt.bad .lt{background:var(--bad);color:#fff}
+.star{border:0;background:none;font-size:1.3rem;line-height:1;padding:2px 6px;color:var(--muted)}
+.star.on{color:#e8a300}
+.qtext{font-size:1.1rem;margin:6px 0 12px;white-space:pre-line}
+.dlg{margin:8px 0 12px;display:flex;flex-direction:column;gap:7px}
+.dlg .ln{background:var(--pri2);border-radius:4px 14px 14px 14px;padding:7px 13px;max-width:92%}
+.dlg .ln.r{align-self:flex-end;background:var(--card);border:1.5px solid var(--line);border-radius:14px 4px 14px 14px}
+.dlg .who{font-family:var(--fd);font-weight:600;color:var(--pri);margin-right:6px}
+.blank{display:inline-block;min-width:80px;border-bottom:2.5px solid var(--text);text-align:center}
+.errq{font-size:1.18rem;margin:10px 0 6px;line-height:2.2}
+.errq u{text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--pri)}
+.errq .lab{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;font-family:var(--fd);font-size:.72rem;font-weight:600;border:1.6px solid var(--pri);color:var(--pri);border-radius:50%;margin:0 4px 0 8px;vertical-align:middle;line-height:1}
+.hint{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:transparent;border:1.5px solid var(--line);border-radius:8px;padding:8px 12px;transition:background .12s,border-color .12s}
+.opt:hover:not([disabled]){border-color:var(--ink,var(--pri));background:var(--pri2)}
+.opt .lt{flex:0 0 32px;height:32px;border:2px solid var(--muted);border-radius:50%;color:var(--muted);font-family:var(--fd);font-weight:600;font-size:.88rem;display:flex;align-items:center;justify-content:center;background:var(--card)}
+.opt.sel{border-color:var(--text);background:var(--pri2)}
+.opt.sel .lt{background:var(--text);border-color:var(--text);color:var(--card)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .lt{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}.opt.bad .lt{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.bad>span:last-child{text-decoration:line-through;text-decoration-color:var(--bad)}
 .opt[disabled]{cursor:default}
-.exp{margin-top:10px;background:var(--okbg);border-left:4px solid var(--ok);border-radius:8px;padding:8px 12px;font-size:.96rem}
+.exp{margin-top:12px;background:var(--okbg);border-left:5px solid var(--ok);border-radius:4px 8px 8px 4px;padding:9px 14px;font-size:.97rem}
 .exp.wrong{background:var(--badbg);border-color:var(--bad)}
-.passage{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
-.passage h3{margin:0 0 6px;font-size:1.05rem}
-.passage p{margin:.5em 0}
-.passage.cloze{font-size:1.04rem;line-height:2}
-.cb{display:inline-block;min-width:74px;text-align:center;border-bottom:2px solid var(--muted);color:var(--muted);padding:0 4px;font-weight:500}
-.cb.cur{border-color:var(--pri);color:var(--pri);background:var(--pri2);border-radius:6px 6px 0 0}
-.cb.filled{color:var(--text);font-weight:700}
+.passage{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:14px 20px;margin:16px 0;background-image:repeating-linear-gradient(transparent 0,transparent 31px,rgba(36,71,214,.08) 31px,rgba(36,71,214,.08) 32px)}
+.passage h3{margin:0 0 6px;font-size:1.08rem;font-weight:600}
+.passage p{margin:0 0 .6em;line-height:32px}
+.passage.cloze{font-size:1.04rem}
+.passage.cloze{background-image:repeating-linear-gradient(transparent 0,transparent 35px,rgba(36,71,214,.08) 35px,rgba(36,71,214,.08) 36px)}
+.passage.cloze p{line-height:36px}
+.cb{display:inline-block;min-width:78px;text-align:center;border-bottom:2px solid var(--muted);color:var(--muted);padding:0 4px;line-height:1.4}
+.cb.cur{border-color:var(--text);color:var(--text);background:var(--hl);color:#14213d;font-weight:600}
+.cb.filled{color:var(--text);font-weight:600}
 .cb.okc{color:var(--ok);border-color:var(--ok)}.cb.badc{color:var(--bad);border-color:var(--bad)}
 details.pd{margin:14px 0}
-details.pd summary{cursor:pointer;font-weight:700;color:var(--pri)}
-.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
-select,input[type=number]{font:inherit;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text)}
-label.chk{display:inline-flex;gap:5px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:5px 10px;background:var(--card);cursor:pointer}
-.pager{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:20px 0}
-.pager .btn.cur{background:var(--pri);color:#fff;border-color:var(--pri)}
-/* exam */
-.examTop{position:sticky;top:50px;z-index:15;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:var(--shadow)}
-.timer{font-variant-numeric:tabular-nums;font-size:1.5rem;font-weight:700;padding:2px 12px;border-radius:10px;background:var(--pri2);color:var(--pri)}
-.timer.warn{background:var(--warnbg);color:var(--warn)}
-.timer.crit{background:var(--badbg);color:var(--bad);animation:pulse 1s infinite}
-@keyframes pulse{50%{opacity:.55}}
-.examBody{display:grid;grid-template-columns:1fr 240px;gap:16px;align-items:start;margin-top:14px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
-.split .passage{position:sticky;top:130px;max-height:calc(100vh - 150px);overflow:auto;margin:0}
-.navbox{position:sticky;top:130px}
-.navg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
-.navg button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 0;font-weight:500;position:relative}
-.navg button.ans{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
-.navg button.cur{background:var(--pri);color:#fff;border-color:var(--pri)}
-.navg button.flag::after{content:"⚑";position:absolute;top:-6px;right:-3px;font-size:.75rem;color:var(--warn)}
-.legend{font-size:.8rem;color:var(--muted);margin-top:8px}
-.examBar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:8px;justify-content:center;z-index:15}
+details.pd summary{cursor:pointer;font-family:var(--fd);font-weight:600;color:var(--pri)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+select,input[type=number]{font:inherit;padding:6px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--text)}
+label.chk{display:inline-flex;gap:6px;align-items:center;border:1.5px solid var(--line);border-radius:8px;padding:5px 11px;background:var(--card);cursor:pointer}
+.pager{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.pager .btn.cur{background:var(--text);color:var(--card);border-color:var(--text)}
+.examTop{position:sticky;top:52px;z-index:15;background:var(--navy);color:#fff;border-radius:10px;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:4px 4px 0 var(--sh)}
+.examTop .sub{color:#b9c3e0}
+.examTop .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.examTop .btn:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.1)}
+.examTop .btn.pri{background:var(--hl);border-color:var(--hl);color:#14213d}
+.timer{font-family:var(--fd);font-variant-numeric:tabular-nums;font-size:1.55rem;font-weight:600;padding:0 14px;border-radius:6px;background:var(--hl);color:#14213d;line-height:1.5}
+.timer.warn{background:#ff9f1c}
+.timer.crit{background:var(--bad);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.examBody{display:grid;grid-template-columns:1fr 250px;gap:18px;align-items:start;margin-top:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.split .passage{position:sticky;top:132px;max-height:calc(100vh - 150px);overflow:auto;margin:16px 0}
+.navbox{position:sticky;top:132px}
+.navg{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.navg button{border:1.5px solid var(--line);background:var(--card);border-radius:50%;aspect-ratio:1;padding:0;font-family:var(--fd);font-weight:500;font-size:.88rem;position:relative}
+.navg button.ans{background:var(--text);border-color:var(--text);color:var(--card)}
+.navg button.cur{outline:3px solid var(--hl);outline-offset:1px}
+.navg button.flag::after{content:"⚑";position:absolute;top:-8px;right:-4px;font-size:.8rem;color:#e8590c}
+.legend{font-size:.82rem;color:var(--muted);margin-top:10px}
+.examBar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1.5px solid var(--line);padding:10px 16px;display:flex;gap:10px;justify-content:center;z-index:15}
 .pause{text-align:center;padding:70px 20px}
-.big{font-size:3rem;font-weight:700;color:var(--pri)}
-.score{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.ring{width:130px;height:130px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.9rem;font-weight:700;background:conic-gradient(var(--pri) var(--p),var(--line) 0)}
-.ring span{background:var(--card);width:100px;height:100px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.big{font-family:var(--fd);font-size:3rem;font-weight:700;line-height:1.1}
+.score{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.ring{width:136px;height:136px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:1.9rem;font-weight:700;background:conic-gradient(var(--ink,var(--pri)) var(--p),var(--line) 0)}
+.ring span{background:var(--card);width:108px;height:108px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+table{border-collapse:collapse;width:100%;background:var(--card);border:1.5px solid var(--line)}
 th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:.95rem}
-th{background:var(--pri2)}
+th{background:var(--pri2);font-family:var(--fd);font-weight:600}
 .empty{text-align:center;color:var(--muted);padding:40px}
-@media(max-width:820px){.examBody{grid-template-columns:1fr}.split{grid-template-columns:1fr}.split .passage{position:static;max-height:none}.navbox{position:static}.navg{grid-template-columns:repeat(10,1fr)}.examTop{top:50px}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.sheet{justify-self:start;transform:rotate(1deg)}.examBody{grid-template-columns:1fr}.split{grid-template-columns:1fr}.split .passage{position:static;max-height:none}.navbox{position:static}.navg{grid-template-columns:repeat(10,1fr)}.examTop{top:52px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header.top,.examBar,.btn,.filters,.pager,.star{display:none!important}body{background:#fff;color:#000}.q,.card,.passage{box-shadow:none;break-inside:avoid}details.pd{display:block}details.pd>*{display:block}}
 </style>
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="#/">📚 English Entrance Exam</a>
+  <a class="logo" href="#/">English Entrance Exam</a>
   <nav>
     <a class="btn sm" href="#/">หน้าหลัก</a>
     <a class="btn sm" href="#/history">ประวัติ</a>
@@ -125,19 +151,2959 @@ th{background:var(--pri2)}
 </header>
 <main id="app"></main>
 
-<script src="data/conversation.js"></script>
-<script src="data/reading.js"></script>
-<script src="data/cloze.js"></script>
-<script src="data/error.js"></script>
+<script>
+window.EXAM_DATA = window.EXAM_DATA || {};
+window.EXAM_DATA.conversation = [
+{"id":"c001","level":"A2","q":"A: Excuse me, how can I get to the post office?\nB: _____","options":["Go straight and turn left at the bank.","I went there yesterday.","It is a big building.","Yes, I can get a letter."],"answer":0,"exp":"ผู้ถามขอทางไป จึงต้องตอบด้วยการบอกเส้นทาง เช่น Go straight and turn left"},
+{"id":"c002","level":"B1","q":"A: I'm sorry I'm late. My bus broke down.\nB: _____","options":["You should have taken a taxi yesterday.","That's all right. Please take your seat.","Congratulations on being late.","It's my pleasure."],"answer":1,"exp":"เมื่อมีคนขอโทษเรื่องมาสาย ตอบรับคำขอโทษด้วย That's all right"},
+{"id":"c003","level":"A1","q":"A: Thank you for the present!\nB: _____","options":["Yes, please.","Sorry.","You're welcome.","Goodbye."],"answer":2,"exp":"ตอบคำขอบคุณด้วย You're welcome"},
+{"id":"c004","level":"B2","q":"A: I was wondering if you could cover my shift on Friday.\nB: _____","options":["I'm covering it yesterday.","Yes, you were wondering.","No, I don't wonder.","Let me check my schedule and get back to you."],"answer":3,"exp":"เป็นการขอร้องอย่างสุภาพ ตอบรับอย่างสุภาพด้วย Let me check my schedule"},
+{"id":"c005","level":"A2","q":"A: Hello, may I speak to Somchai, please?\nB: _____","options":["Yes, I can speak English.","He is a student.","Speaking. Who's calling?","Please call him yesterday."],"answer":2,"exp":"ทางโทรศัพท์ ถ้าผู้รับสายคือคนที่ขอพูดด้วย ใช้ Speaking."},
+{"id":"c006","level":"B1","q":"A: Would you like to come to my birthday party on Saturday?\nB: _____","options":["I'd love to, but I have to visit my grandmother.","Happy birthday to you!","Yes, I would like to birthday.","No, I don't like Saturday party."],"answer":0,"exp":"ปฏิเสธคำเชิญอย่างสุภาพด้วย I'd love to, but... พร้อมเหตุผล"},
+{"id":"c007","level":"A1","q":"A: What time is it?\nB: _____","options":["It's Monday.","It's blue.","It's my house.","It's half past seven."],"answer":3,"exp":"ถามเวลาต้องตอบเป็นเวลา เช่น half past seven"},
+{"id":"c008","level":"B1","q":"A: I have a terrible headache.\nB: _____","options":["You'd better to take a nap, are you?","Why don't you take a rest and drink some water?","You are welcome to the doctor.","I'm glad to hear that."],"answer":1,"exp":"ให้คำแนะนำด้วย Why don't you + V1 ส่วน I'm glad ใช้กับข่าวดี"},
+{"id":"c009","level":"A2","q":"A: Can I borrow your pen, please?\nB: _____","options":["Yes, I borrow it.","Sure, here you are.","Yes, it's a pen.","No, thank you."],"answer":1,"exp":"ตอบรับคำขอยืมด้วย Sure, here you are"},
+{"id":"c010","level":"B2","q":"A: I think students should be allowed to use phones in class.\nB: _____","options":["That's exactly what I wanted to say, I disagree.","I couldn't agree more, so I disagree.","You are right, so I strongly oppose.","I see your point, but it could distract everyone."],"answer":3,"exp":"ไม่เห็นด้วยอย่างสุภาพใช้ I see your point, but... ตัวเลือกอื่นขัดแย้งในตัวเอง"},
+{"id":"c011","level":"B1","q":"A: Could you tell me where the nearest pharmacy is?\nB: _____","options":["It's next to the supermarket, about two minutes from here.","It takes two hours by train.","I have a fever, so I need medicine.","Yes, I could tell you yesterday."],"answer":0,"exp":"ถามที่ตั้งต้องตอบบอกตำแหน่ง next to the supermarket"},
+{"id":"c012","level":"A2","q":"Waiter: Are you ready to order?\nB: _____","options":["Yes, I'm ready to cook.","No, I order the menu.","Yes, I'd like fried rice, please.","Yes, you are welcome."],"answer":2,"exp":"สั่งอาหารใช้ I'd like ... , please"},
+{"id":"c013","level":"A1","q":"A: How are you?\nB: _____","options":["I'm eight years old.","Yes, I am a student.","See you later, thanks.","I'm fine, thank you."],"answer":3,"exp":"How are you? ตอบเรื่องสบายดีไหม เช่น I'm fine, thank you"},
+{"id":"c014","level":"B1","q":"A: I want to buy this jacket, but it costs 2,500 baht.\nB: Why don't you wait for the sale?\nA: _____","options":["Because I like sales very much, no.","I'm sorry to hear that.","Good idea. It might be cheaper next week.","Yes, I wait it now."],"answer":2,"exp":"Why don't you...? คือการแนะนำ ตอบรับด้วย Good idea"},
+{"id":"c015","level":"B2","q":"A: The meeting has been moved to 3 p.m.\nB: _____","options":["Great, I'll be waiting since 3 p.m. yesterday.","Hmm, I have a clash at that time. Is there any chance we could do it earlier?","The meeting is moving by itself.","I'm happy to meet you at 3 a.m."],"answer":1,"exp":"บอกว่าเวลาไม่สะดวกและเสนอทางเลือกอย่างสุภาพ"},
+{"id":"c016","level":"A2","q":"A: Would you like some more soup?\nB: _____","options":["No, thanks. I'm full.","Yes, I'm not hungry.","No, please, more.","Yes, I'm full."],"answer":0,"exp":"ปฏิเสธเสนอเพิ่มอาหารด้วย No, thanks. I'm full."},
+{"id":"c017","level":"B1","q":"A: I can't decide which university to apply to.\nB: _____","options":["If I were you, I'd talk to a career counselor first.","If I am you, I will talked to a counselor.","I decided to apply yesterday, so you can't.","You're welcome to apply to me."],"answer":0,"exp":"ให้คำแนะนำด้วย If I were you, I'd + V1"},
+{"id":"c018","level":"A2","q":"A: Is this seat taken?\nB: _____","options":["Yes, I'm taking a seat yesterday.","No, go ahead.","No, it is a chair.","It takes ten minutes."],"answer":1,"exp":"ถามว่าที่นั่งว่างไหม ตอบ No, go ahead. แปลว่าว่างนั่งได้"},
+{"id":"c019","level":"B1","q":"A: Our flight has been cancelled because of the storm.\nB: _____","options":["Congratulations! That's wonderful news.","Thank you for cancelling it.","What a pity! Let's ask the airline about another flight.","Please give me your passport yesterday."],"answer":2,"exp":"ข่าวร้ายควรตอบด้วย What a pity! ไม่ใช่ Congratulations"},
+{"id":"c020","level":"B2","q":"A: I'm afraid I can't finish the report by Monday.\nB: _____","options":["I'm afraid you can finish it by Monday last week.","Never mind, you have finished it already, haven't you?","Well, finish it as soon as you did.","That's a shame, but if you tell me what's holding you up, I might be able to lend a hand."],"answer":3,"exp":"แสดงความเห็นใจและเสนอช่วยด้วย lend a hand"},
+{"id":"c021","level":"A2","q":"A: What does your brother look like?\nB: _____","options":["He likes playing football.","He is looking at me.","He's tall and has short black hair.","He's fine, thanks."],"answer":2,"exp":"What ... look like? ถามรูปร่างหน้าตา ต้องตอบลักษณะภายนอก"},
+{"id":"c022","level":"B1","q":"A: Is the station far from here?\nB: _____","options":["No, it's only a five-minute walk.","Yes, it's far from my age.","No, the station is yesterday.","I'm walking to a long train."],"answer":0,"exp":"ถามระยะทางต้องตอบระยะทาง เช่น a five-minute walk"},
+{"id":"c023","level":"A1","q":"A: Do you like pizza?\nB: _____","options":["Yes, I like.","Yes, it is.","No, I am.","Yes, I do."],"answer":3,"exp":"คำถาม Do you...? ตอบ Yes, I do."},
+{"id":"c024","level":"B2","q":"A: I'd rather not go hiking this weekend; the forecast looks terrible.\nB: _____","options":["Fair enough. We might go hiking in the rain happily, because you'd rather not.","Fair enough. We could postpone it until the weather clears up.","I'd rather you went hiking yesterday.","That's settled then; the forecast is wonderful."],"answer":1,"exp":"เมื่อพยากรณ์อากาศแย่ ควรเสนอเลื่อนด้วย postpone"},
+{"id":"c025","level":"A2","q":"A: May I go to the toilet, Teacher?\nB: _____","options":["Yes, I may.","Yes, you may.","No, I don't go.","Yes, you are."],"answer":1,"exp":"ขออนุญาตด้วย May I...? ตอบ Yes, you may."},
+{"id":"c026","level":"B1","q":"A: I've lost my wallet!\nB: _____","options":["Well done! You have a new wallet.","It's not my fault you found it.","Lucky you! Enjoy your wallet.","Oh no! When did you last have it?"],"answer":3,"exp":"กระเป๋าเงินหาย ควรแสดงความเห็นใจและถามต่อ"},
+{"id":"c027","level":"A1","q":"A: Is this your bag?\nB: _____","options":["Yes, it is.","Yes, I am.","No, I'm not.","Yes, you do."],"answer":0,"exp":"คำถาม Is this...? ตอบ Yes, it is."},
+{"id":"c028","level":"B1","q":"A: You look great in that dress!\nB: _____","options":["Don't say that; I don't need your opinion.","I know. I'm always the best-looking.","Thank you. That's very kind of you.","No, it isn't. It's terrible and you are lying."],"answer":2,"exp":"รับคำชมด้วย Thank you. That's very kind of you."},
+{"id":"c029","level":"A2","q":"A: Where's the library?\nB: _____","options":["It's open at nine.","It's a big book.","I'm going by bus.","It's opposite the canteen."],"answer":3,"exp":"Where ถามสถานที่ ตอบด้วยตำแหน่ง opposite"},
+{"id":"c030","level":"B2","q":"A: Do you mind if I open the window? It's stuffy in here.\nB: _____","options":["Yes, I mind. Please go ahead.","Yes, I don't mind at all.","Not at all. Go ahead.","No, you can't mind it."],"answer":2,"exp":"Do you mind if...? ถ้าไม่ขัดข้องตอบ Not at all."},
+{"id":"c031","level":"B1","q":"A: Would you like to go to the movies tonight?\nB: I'd love to, but I have to finish my homework.\nA: _____","options":["Great, see you at the cinema.","That's okay. Maybe another time.","Yes, you don't have homework.","Why do you love homework?"],"answer":1,"exp":"เมื่ออีกฝ่ายปฏิเสธ ตอบด้วย That's okay. Maybe another time."},
+{"id":"c032","level":"A2","q":"A: How much is this T-shirt?\nB: _____","options":["It's 250 baht.","It's very hot.","It's size M.","It's a gift."],"answer":0,"exp":"How much ถามราคา ต้องตอบเป็นราคา"},
+{"id":"c033","level":"A1","q":"A: What's your name?\nB: _____","options":["My name is Mali.","I'm ten.","It's a pen.","Yes, please."],"answer":0,"exp":"What's your name? ตอบ My name is ..."},
+{"id":"c034","level":"B1","q":"A: The restaurant is full. We'll have to wait for 30 minutes.\nB: _____","options":["Let's wait for 30 minutes ago.","Let's try another place nearby instead.","We have eaten it already, haven't we?","Well, that's the full of me."],"answer":1,"exp":"เสนอทางเลือกอื่นอย่างเหมาะสม Let's try another place"},
+{"id":"c035","level":"B2","q":"A: Would you care for some dessert?\nB: _____","options":["Yes, I couldn't care less.","Not really; I care a lot about desserts.","Thank you, but I couldn't eat another bite.","I'm sorry, but dessert is not caring."],"answer":2,"exp":"ปฏิเสธเพราะอิ่มด้วย I couldn't eat another bite"},
+{"id":"c036","level":"A2","q":"A: Why were you absent yesterday?\nB: _____","options":["I'll be absent tomorrow.","Because I'm absent.","Yes, I was.","Because I had a fever."],"answer":3,"exp":"Why ต้องตอบเหตุผลด้วย Because"},
+{"id":"c037","level":"B1","q":"A: I think we should recycle more at school.\nB: _____","options":["I agree, so we shouldn't.","I don't agree with you, so you're right.","I totally agree. It would help the environment.","You think I'm a school."],"answer":2,"exp":"แสดงความเห็นด้วยด้วย I totally agree"},
+{"id":"c038","level":"A2","q":"A: Hello. Can I take a message?\nB: _____","options":["Yes, please tell him that Pim called.","Yes, I am a message.","No, he takes it.","Yes, please call me message."],"answer":0,"exp":"รับฝากข้อความทางโทรศัพท์ ตอบว่าให้บอกว่าใครโทรมา"},
+{"id":"c039","level":"B1","q":"A: Sorry, I broke your pencil case.\nB: _____","options":["You're welcome to break it.","It doesn't matter if you're sorry for sorry.","Thank you for breaking my pencil case.","Don't worry about it. It was old anyway."],"answer":3,"exp":"รับคำขอโทษด้วย Don't worry about it."},
+{"id":"c040","level":"B2","q":"A: I've been offered a job abroad, but I'm not sure whether to take it.\nB: _____","options":["You should have taken it, so don't take it.","It's a big decision. Have you weighed up the pros and cons?","That's the job I offered abroad to you.","Whatever; abroad is not sure."],"answer":1,"exp":"ช่วยให้คำปรึกษาด้วย weigh up the pros and cons"},
+{"id":"c041","level":"A2","q":"A: Would you like tea or coffee?\nB: _____","options":["Yes, please.","Tea, please.","I'm fine, tea.","No, I would."],"answer":1,"exp":"คำถามเลือก (or) ต้องตอบเลือกอย่างใดอย่างหนึ่ง"},
+{"id":"c042","level":"B1","q":"A: You should see a dentist about that toothache.\nB: _____","options":["You're right. I'll make a dentist for my teeth yesterday.","I see. The dentist is seeing me ache.","No, the toothache should see me.","You're right. I'll make an appointment today."],"answer":3,"exp":"รับคำแนะนำด้วย You're right. I'll + V1"},
+{"id":"c043","level":"A1","q":"A: Good morning, Mr. Lee.\nB: _____","options":["Good morning, Anna.","Good night, Anna.","Good bye, morning.","Good afternoon, Mr. Lee."],"answer":0,"exp":"ทักทายตอนเช้าตอบ Good morning"},
+{"id":"c044","level":"B2","q":"A: Excuse me, I ordered the grilled salmon, but this is chicken.\nB: _____","options":["Yes, you ordered the chicken so eat it, please apologise.","The chicken is grilled by salmon.","I do apologise. I'll take it back and bring the salmon right away.","Well, it's your problem if you ordered it."],"answer":2,"exp":"เมื่อลูกค้าร้องเรียน พนักงานควรขอโทษและแก้ไข"},
+{"id":"c045","level":"A2","q":"A: What are you going to do this weekend?\nB: _____","options":["I visited my grandparents last year.","I go to visit yesterday.","I'm visiting my grandparents' last.","I'm going to visit my grandparents."],"answer":3,"exp":"ถามแผนอนาคตใช้ be going to"},
+{"id":"c046","level":"B1","q":"A: Hi, Ann. I'm calling about the homework. Is this a good time?\nB: _____","options":["Yes, you have called about the homework yesterday.","No, I'm good time.","Sorry, I'm about to have dinner. Can I call you back?","Hello, this is the homework."],"answer":2,"exp":"ปฏิเสธการคุยโทรศัพท์อย่างสุภาพและขอโทรกลับ"},
+{"id":"c047","level":"A1","q":"A: Can you swim?\nB: _____","options":["Yes, I swim can.","Yes, I can.","Yes, I do can.","No, I swim."],"answer":1,"exp":"Can you...? ตอบ Yes, I can."},
+{"id":"c048","level":"B1","q":"A: Which do you prefer, going by bus or by train?\nB: _____","options":["I prefer the train because it's faster.","I prefer going bus than train fast.","Yes, I prefer.","I'm preferring to the train, by faster."],"answer":0,"exp":"บอกความชอบด้วย I prefer + noun พร้อมเหตุผล"},
+{"id":"c049","level":"A2","q":"A: Thanks for helping me with my homework.\nB: _____","options":["No problem. Anytime.","Yes, it's helpful.","Thank you, I help.","I'm helping at homework."],"answer":0,"exp":"ตอบคำขอบคุณด้วย No problem."},
+{"id":"c050","level":"B2","q":"A: I can't believe I failed the driving test again.\nB: _____","options":["You must be delighted to fail.","Don't be too hard on yourself. You'll pass next time.","Well done on passing so easily.","Why did you pass it again?"],"answer":1,"exp":"ปลอบใจเมื่ออีกฝ่ายสอบตก"},
+{"id":"c051","level":"B1","q":"A: Could you recommend a good book for a long trip?\nB: _____","options":["I recommend the long trip for a book.","Yes, books are good, trip.","How about this mystery novel? I couldn't put it down.","No, I couldn't recommend it, I read."],"answer":2,"exp":"แนะนำด้วย How about...? ตามด้วยเหตุผล"},
+{"id":"c052","level":"A2","q":"A: How often do you play football?\nB: _____","options":["For two hours.","At the stadium.","Last Sunday.","Twice a week."],"answer":3,"exp":"How often ถามความถี่ ตอบ Twice a week"},
+{"id":"c053","level":"A1","q":"A: Is she your sister?\nB: _____","options":["Yes, he is.","Yes, I am.","Yes, she is.","Yes, they are."],"answer":2,"exp":"ประธาน she ต้องตอบ Yes, she is."},
+{"id":"c054","level":"B1","q":"A: Do you think it will rain this afternoon?\nB: _____","options":["I'm not sure, but you'd better take an umbrella.","Yes, it rained this afternoon.","I think so, it is raining yesterday.","No, it will rain."],"answer":0,"exp":"ถามการคาดการณ์ ตอบแบบไม่แน่ใจพร้อมคำแนะนำ"},
+{"id":"c055","level":"B2","q":"A: Sorry to bother you, but could you possibly keep the noise down? I'm trying to study.\nB: _____","options":["You're welcome to study here, then.","Sorry to bother you, but keep it down yourself.","No, I couldn't possibly study.","Oh, I'm terribly sorry. I didn't realise. I'll turn it down."],"answer":3,"exp":"ขอโทษและยอมทำตามคำขอ"},
+{"id":"c056","level":"A2","q":"A: Hello, is Ben there?\nB: Sorry, he's out.\nA: _____","options":["He's out of me.","Could you ask him to call me back?","Yes, I'm out.","Can I ask him to call me back?"],"answer":1,"exp":"ผู้โทรขอให้ฝากข้อความด้วย Could you ask him to...?"},
+{"id":"c057","level":"B1","q":"A: I'm so nervous about my English presentation.\nB: _____","options":["You should be nervous about the presentation yesterday.","Don't worry. Just take a deep breath and you'll be fine.","Congratulations on your nervous presentation.","Why English is nervous?"],"answer":1,"exp":"ให้กำลังใจด้วย Don't worry."},
+{"id":"c058","level":"A2","q":"A: Where did you go on holiday?\nB: _____","options":["We go to Chiang Mai tomorrow.","We're going to Chiang Mai next week.","We have gone to Chiang Mai tomorrow.","We went to Chiang Mai."],"answer":3,"exp":"ถามเรื่องอดีต ตอบด้วย Past Simple went"},
+{"id":"c059","level":"B1","q":"A: May I have the bill, please?\nB: _____","options":["Certainly. I'll bring it right away.","Yes, you may have a bill bird.","No, you may not eat.","Certainly, I'll bill you tomorrow yesterday."],"answer":0,"exp":"ขอเช็คบิล พนักงานตอบ Certainly."},
+{"id":"c060","level":"B2","q":"A: Do you reckon we'll make it to the station on time?\nB: _____","options":["Yes, we made it on time last week.","I reckon the station is on time.","Only if we hurry. The train leaves in ten minutes.","No, the train will leave ten minutes ago."],"answer":2,"exp":"make it = ไปถึงทัน ตอบเรื่องความเป็นไปได้"},
+{"id":"c061","level":"A2","q":"A: Is there a bank near here?\nB: _____","options":["Yes, it's a bank.","No, I'm near.","Yes, I have a bank near.","Yes, there's one next to the market."],"answer":3,"exp":"Is there...? ตอบ Yes, there's..."},
+{"id":"c062","level":"B1","q":"A: I'm thinking of joining the school's English club.\nB: _____","options":["That sounds terrible; you'd improve nothing, so join.","That's a clubs of English joining.","That sounds great. You'd improve your speaking skills.","Yes, I'm thinking of you."],"answer":2,"exp":"ตอบรับแผนด้วย That sounds great."},
+{"id":"c063","level":"A1","q":"A: Where are you from?\nB: _____","options":["I'm Thailand.","I'm from Thailand.","I from Thailand am.","I'm at Thailand year."],"answer":1,"exp":"Where are you from? ตอบ I'm from + ประเทศ"},
+{"id":"c064","level":"B2","q":"A: I'd appreciate it if you could send me the file by noon.\nB: _____","options":["Certainly. I'll email it to you before then.","You appreciate me by noon, I send.","Noon is the file by sent.","Yes, I'd appreciate it, thanks, I'll send you."],"answer":0,"exp":"ตอบรับคำขอเป็นทางการด้วย Certainly. I'll..."},
+{"id":"c065","level":"A2","q":"A: Can you help me carry these books?\nB: _____","options":["Sure, no problem.","Yes, I can carry you.","No, you are help.","Sure, books are heavy to help."],"answer":0,"exp":"ตอบรับคำขอความช่วยเหลือด้วย Sure, no problem."},
+{"id":"c066","level":"B1","q":"A: I'm sorry, I can't come to the study group tomorrow.\nB: _____","options":["That's a pity. You came to the study group yesterday.","That's a pity. Will you be able to join us next time?","It's all right. Tomorrow was yesterday.","Why do you come tomorrow?"],"answer":1,"exp":"แสดงความเสียดายแล้วถามต่ออย่างสุภาพ"},
+{"id":"c067","level":"A1","q":"A: What colour is your bag?\nB: _____","options":["It's big.","It's Mali's.","It's blue.","It's on the table."],"answer":2,"exp":"What colour ถามสี ต้องตอบเป็นสี"},
+{"id":"c068","level":"B1","q":"A: Excuse me, what time does the last bus leave?\nB: _____","options":["It leaves for Chiang Mai.","It cost 20 baht.","The bus is yellow.","At 10:30 p.m., I think. You'd better check the sign."],"answer":3,"exp":"What time ถามเวลา ต้องตอบเป็นเวลา"},
+{"id":"c069","level":"A2","q":"A: What would you like to drink?\nB: _____","options":["I like drink orange juice.","Yes, I'd like.","I'd like orange juice, please.","I want drinking orange."],"answer":2,"exp":"สั่งเครื่องดื่มด้วย I'd like + noun"},
+{"id":"c070","level":"B2","q":"A: I've been feeling run down lately.\nB: _____","options":["You might want to get some rest and see a doctor if it doesn't improve.","You might want to get some run and see a doctor yesterday.","You are feeling down on the road.","Lately you have run down the stairs."],"answer":0,"exp":"run down = อ่อนเพลีย จึงแนะนำให้พักผ่อนและพบแพทย์"},
+{"id":"c071","level":"B1","q":"A: Would you like me to carry your bag?\nB: _____","options":["Yes, I'd like you to carry me.","No, I would like a bag.","I carry my bag kindly.","That's very kind of you, but I can manage."],"answer":3,"exp":"ปฏิเสธข้อเสนออย่างสุภาพด้วย That's very kind of you, but..."},
+{"id":"c072","level":"A2","q":"A: Let's play badminton after school.\nB: _____","options":["Yes, play is good.","Sounds good. See you at the court.","No, badminton is a bird.","I played it after school ago."],"answer":1,"exp":"รับคำชวนด้วย Sounds good."},
+{"id":"c073","level":"A1","q":"A: Can I have some water, please?\nB: _____","options":["You're welcome water.","Here you are.","Yes, I'm water.","Good night."],"answer":1,"exp":"ยื่นสิ่งของให้พูดว่า Here you are."},
+{"id":"c074","level":"B1","q":"A: I didn't get the homework. Could you explain it again?\nB: _____","options":["Sure. I didn't get the homework either, so go home.","Yes, I again explained yesterday you.","No, I explain you homework.","Sure. Which part don't you understand?"],"answer":3,"exp":"ตอบรับคำขอให้อธิบายและถามต่อ"},
+{"id":"c075","level":"B2","q":"A: Do you fancy going out for dinner tonight?\nB: _____","options":["I'd love to, but I'm swamped with work. How about tomorrow?","I fancy you going out dinner tonight.","Yes, dinner went out tonight.","Not at all; I fancy tonight dinner."],"answer":0,"exp":"ปฏิเสธชวนอย่างสุภาพและเสนอวันใหม่ How about tomorrow?"},
+{"id":"c076","level":"A2","q":"A: Do you want to go shopping on Sunday?\nB: _____","options":["Yes, I am going shopping yesterday.","No, I don't want to shopping.","Yes, let's go.","Yes, I go shop Sunday."],"answer":2,"exp":"ตอบรับคำชวนด้วย Yes, let's go."},
+{"id":"c077","level":"B1","q":"A: Excuse me, I think you're sitting in my seat.\nB: _____","options":["Thank you, this is my seat now.","Don't mention it; sit with me.","You're welcome. It's my pleasure.","Oh, I'm sorry. Let me check my ticket."],"answer":3,"exp":"เมื่อถูกทักผิดที่นั่ง ควรขอโทษและตรวจสอบ"},
+{"id":"c078","level":"A2","q":"A: I have a sore throat.\nB: _____","options":["Congratulations! Enjoy it.","That's great. Have a nice day.","I'm sorry to hear that. You should drink warm water.","I hope you win."],"answer":2,"exp":"เรื่องสุขภาพไม่ดีตอบ I'm sorry to hear that."},
+{"id":"c079","level":"B1","q":"A: I'm planning a trip to Japan next spring.\nB: _____","options":["Lucky you! I went to Japan next spring.","Lucky you! Are you going to see the cherry blossoms?","Congratulations, you will plan yesterday.","I'm planning Japan to you."],"answer":1,"exp":"แสดงความยินดีและถามต่อเรื่องแผน"},
+{"id":"c080","level":"B2","q":"A: To be honest, I'm not convinced this plan will work.\nB: _____","options":["I see where you're coming from, but let's give it a try first.","I'm convinced that you're not convinced, so I'm convinced.","Honest? The plan is working yesterday.","Not convinced is a plan to work."],"answer":0,"exp":"โต้แย้งสุภาพด้วย I see where you're coming from, but..."},
+{"id":"c081","level":"A2","q":"A: Can you speak more slowly, please?\nB: _____","options":["Sure. Is that better?","Yes, I am speaking slowly.","No, I speak English is fast.","You're welcome to slowly."],"answer":0,"exp":"ตอบรับคำขอด้วย Sure."},
+{"id":"c082","level":"B1","q":"A: Our teacher is giving us a surprise test tomorrow.\nB: _____","options":["Really? We studied tomorrow's test last night.","Really? We'd better study tonight.","Surprise! Happy birthday.","I'm surprised you're a teacher."],"answer":1,"exp":"We'd better + V1 = ควรจะทำ"},
+{"id":"c083","level":"A1","q":"A: Do you have a pencil?\nB: _____","options":["Yes, I am.","Yes, it does.","Yes, I do.","No, I'm not a pencil."],"answer":2,"exp":"Do you have...? ตอบ Yes, I do."},
+{"id":"c084","level":"B2","q":"A: Could you give me a hand with this project?\nB: _____","options":["Of course. My hand is not given.","I'd give you a project of my hand.","Yes, a hand gives projects.","Of course. Just tell me what needs doing."],"answer":3,"exp":"give someone a hand = ช่วยเหลือ"},
+{"id":"c085","level":"A2","q":"A: Would you like to join us for lunch?\nB: _____","options":["Thanks, I'd like to joined.","Yes, I'd lunch you.","Thanks, I'd love to.","No, thanks, I'd love to."],"answer":2,"exp":"ตอบรับคำเชิญด้วย Thanks, I'd love to."},
+{"id":"c086","level":"B1","q":"A: Sorry, I forgot to bring the book I promised to lend you.\nB: _____","options":["That's okay. You can bring it next time.","You're welcome. Bring it forgot.","Thank you for forgetting it.","Oh, I forgot you promised, so I'm sorry."],"answer":0,"exp":"รับคำขอโทษด้วย That's okay."},
+{"id":"c087","level":"A1","q":"A: This is my friend, Tom.\nB: _____","options":["See you tomorrow, Tom.","How much is it, Tom?","I'm sorry, Tom.","Nice to meet you, Tom."],"answer":3,"exp":"เมื่อถูกแนะนำตัวตอบ Nice to meet you."},
+{"id":"c088","level":"B1","q":"A: What should I do if I miss the school bus?\nB: _____","options":["You could missed it for the bus.","You could call your parents or take a taxi.","You should miss it, then you do.","Miss the bus is not school."],"answer":1,"exp":"เสนอทางเลือกด้วย You could + V1"},
+{"id":"c089","level":"A2","q":"A: Excuse me, where can I buy a ticket?\nB: _____","options":["At seven o'clock.","At the counter over there.","For two adults.","It's 100 baht."],"answer":1,"exp":"Where ตอบสถานที่ At the counter"},
+{"id":"c090","level":"B2","q":"A: I wish I hadn't spent all my money on that gadget.\nB: _____","options":["Well, what's done is doing; you spend now.","I wish I did spend yours.","You wished it was spent yesterday.","Well, what's done is done. You'll know better next time."],"answer":3,"exp":"ปลอบใจด้วยสำนวน what's done is done"},
+{"id":"c091","level":"B1","q":"A: I'd like to book a table for four at 7 p.m.\nB: _____","options":["Certainly. May I have your name, please?","Certainly. You are four tables at 7.","Yes, I booked a table at yesterday.","No, you'd like at seven."],"answer":0,"exp":"พนักงานรับจองถามชื่อลูกค้า"},
+{"id":"c092","level":"A2","q":"A: Could I have a glass of milk?\nB: _____","options":["Yes, a glass is milk.","No, I couldn't glass.","Sure. Here you are.","I'm sorry, I have a milk."],"answer":2,"exp":"ตอบรับคำขอด้วย Sure. Here you are."},
+{"id":"c093","level":"A1","q":"A: Goodbye! See you tomorrow.\nB: _____","options":["Hello! Nice to meet you.","Good morning!","Thank you very much, hello.","Bye! See you."],"answer":3,"exp":"ลาจากตอบ Bye! See you."},
+{"id":"c094","level":"B1","q":"A: How about taking a taxi instead of walking?\nB: _____","options":["Good idea. I walked taxi.","No, I'd taxi you.","Good idea. It's getting late.","Yes, instead is walking."],"answer":2,"exp":"ตอบรับคำเสนอด้วย Good idea."},
+{"id":"c095","level":"B2","q":"A: Would it be all right if I left early today? I have a dentist's appointment.\nB: _____","options":["That's fine; you were left early yesterday by the dentist.","That's fine, as long as you finish your tasks first.","It's all right, I'd be leaving myself the dentist.","Yes, early is all right if I have."],"answer":1,"exp":"อนุญาตแบบมีเงื่อนไขด้วย as long as"},
+{"id":"c096","level":"A2","q":"A: What's the matter?\nB: _____","options":["I've lost my keys.","I'm Anna.","It's Tuesday.","I'm seven."],"answer":0,"exp":"What's the matter? ถามปัญหา ตอบบอกปัญหา"},
+{"id":"c097","level":"B1","q":"A: How was your trip to Phuket?\nB: _____","options":["It was fantastic. The beaches were beautiful.","It will be fantastic tomorrow.","It is by plane, I think.","Yes, it was a trip."],"answer":0,"exp":"How was...? ถามความรู้สึกเกี่ยวกับอดีต"},
+{"id":"c098","level":"A2","q":"A: Which one do you want, the red or the blue?\nB: _____","options":["Yes, the blue.","The blue one, please.","I want red or blue, yes.","The blue is wanting."],"answer":1,"exp":"คำถามเลือกต้องเลือกข้อใดข้อหนึ่ง"},
+{"id":"c099","level":"B1","q":"A: Congratulations on winning the speech contest!\nB: _____","options":["Congratulations to you winning me.","You're welcome to contest.","Thank you. I'm so happy and I practised a lot.","Sorry, I won it."],"answer":2,"exp":"รับคำแสดงความยินดีด้วย Thank you."},
+{"id":"c100","level":"B2","q":"A: Would you be able to give me a lift to the airport tomorrow?\nB: _____","options":["Yes, I'd be able to lift an airport.","No problem; I lift the airplane.","I gave you a lift yesterday to tomorrow.","No problem. What time is your flight?"],"answer":3,"exp":"give someone a lift = ไปส่ง ตอบรับแล้วถามเวลา"}
+];
+
+</script>
+<script>
+window.EXAM_DATA = window.EXAM_DATA || {};
+window.EXAM_DATA.reading = [
+ {
+  "id": "r01",
+  "level": "A2",
+  "title": "Change of plan",
+  "text": "Subject: Change of plan\n\nHi Nina,\n\nI'm sorry, but I can't come to your birthday party on Saturday. My grandmother is ill, and my family is going to visit her in Chiang Mai. We will leave early on Saturday morning and come back on Monday evening.\n\nI bought a present for you. It is a book about space. I will give it to you at school on Tuesday. I hope you have a wonderful party! Please send me some photos.\n\nYour friend,\nMali",
+  "questions": [
+   {
+    "id": "r01-1",
+    "q": "Why can't Mali go to the party?",
+    "options": [
+     "She is going to visit a sick relative.",
+     "She has to study for a test.",
+     "She is going on holiday with friends.",
+     "Her school is closed on Saturday."
+    ],
+    "answer": 0,
+    "exp": "Mali บอกว่า 'My grandmother is ill' และครอบครัวจะไปเยี่ยมที่เชียงใหม่ จึงไปงานไม่ได้"
+   },
+   {
+    "id": "r01-2",
+    "q": "When will Mali give Nina the present?",
+    "options": [
+     "On Saturday at the party",
+     "On Tuesday at school",
+     "On Monday evening",
+     "She will send it by post."
+    ],
+    "answer": 1,
+    "exp": "ในอีเมลมีประโยค 'I will give it to you at school on Tuesday'"
+   },
+   {
+    "id": "r01-3",
+    "q": "In the email, the word 'ill' means",
+    "options": [
+     "angry",
+     "late",
+     "sick",
+     "busy"
+    ],
+    "answer": 2,
+    "exp": "ill = ไม่สบาย เหมือน sick ซึ่งสอดคล้องกับการต้องไปเยี่ยมคุณยาย"
+   },
+   {
+    "id": "r01-4",
+    "q": "Which statement is true?",
+    "options": [
+     "Mali will come back on Sunday.",
+     "The present is a toy.",
+     "Nina's grandmother lives in Chiang Mai.",
+     "Mali will be away for two nights."
+    ],
+    "answer": 3,
+    "exp": "ออกเช้าวันเสาร์และกลับเย็นวันจันทร์ ('leave early on Saturday... come back on Monday evening') จึงค้างสองคืน"
+   },
+   {
+    "id": "r01-5",
+    "q": "Why did Mali write this email?",
+    "options": [
+     "To invite Nina to Chiang Mai",
+     "To say sorry because she cannot come to the party",
+     "To ask Nina for a book",
+     "To thank Nina for a present"
+    ],
+    "answer": 1,
+    "exp": "ประโยคแรก 'I'm sorry, but I can't come...' บอกจุดประสงค์ คือขอโทษที่ไปงานไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "r02",
+  "level": "B1",
+  "title": "My first week of cooking",
+  "text": "I have never been good at cooking. At home, my mother does almost everything in the kitchen, and I only wash the dishes. Last month, however, she hurt her wrist, so I had to cook for the family for a week. I was nervous, but I decided to try.\n\nOn Monday, I made fried rice. It looked fine, but I put in far too much salt, and my little brother drank three glasses of water. On Tuesday, I burned the eggs because I was watching a video on my phone. After that, I made a rule: no phone in the kitchen.\n\nThings slowly got better. By Thursday, I could make a simple soup, and on Saturday my father said my chicken curry was 'almost as good as Mum's'. That made me proud.\n\nThe week taught me two things. First, cooking needs patience and attention. Second, the people who cook for us every day deserve more thanks. Tonight, I am going to wash the dishes again, but this time I will also say 'thank you' to my mother.",
+  "questions": [
+   {
+    "id": "r02-1",
+    "q": "Why did the writer have to cook for a week?",
+    "options": [
+     "He wanted to win a cooking contest.",
+     "His mother was on holiday.",
+     "His mother hurt her wrist.",
+     "His father asked him to learn."
+    ],
+    "answer": 2,
+    "exp": "ประโยค 'she hurt her wrist, so I had to cook' บอกสาเหตุตรง ๆ"
+   },
+   {
+    "id": "r02-2",
+    "q": "What went wrong on Tuesday?",
+    "options": [
+     "He used too much salt.",
+     "His soup was cold.",
+     "His curry was too spicy.",
+     "He burned the eggs while watching a video."
+    ],
+    "answer": 3,
+    "exp": "'I burned the eggs because I was watching a video on my phone'"
+   },
+   {
+    "id": "r02-3",
+    "q": "In the last paragraph, 'deserve' means",
+    "options": [
+     "should receive because they have earned it",
+     "want to avoid",
+     "usually forget",
+     "often borrow"
+    ],
+    "answer": 0,
+    "exp": "deserve = สมควรได้รับ ผู้ที่ทำอาหารทุกวันสมควรได้รับคำขอบคุณมากกว่านี้"
+   },
+   {
+    "id": "r02-4",
+    "q": "What can we infer about the writer at the end of the story?",
+    "options": [
+     "He is angry with his brother.",
+     "He is bored with cooking.",
+     "He now respects the work his mother does.",
+     "He wants to stop washing dishes."
+    ],
+    "answer": 2,
+    "exp": "เขาตั้งใจจะขอบคุณแม่ ('say thank you to my mother') แสดงว่าเห็นคุณค่างานของแม่"
+   },
+   {
+    "id": "r02-5",
+    "q": "What does 'That' in 'That made me proud' refer to?",
+    "options": [
+     "The burned eggs",
+     "The rule about phones",
+     "The simple soup",
+     "His father's comment about the curry"
+    ],
+    "answer": 3,
+    "exp": "'That' หมายถึงสิ่งที่พ่อพูดก่อนหน้า คือ 'almost as good as Mum's'"
+   }
+  ]
+ },
+ {
+  "id": "r03",
+  "level": "A1",
+  "title": "Library rules",
+  "text": "LIBRARY RULES\n\nOpen: Monday to Friday, 8:00 a.m. to 4:30 p.m.\nClosed on Saturday and Sunday.\n\nPlease be quiet.\nNo food or drink inside.\nYou can borrow three books for two weeks.\nReturn books on time. Late books cost 5 baht a day.\n\nThank you!",
+  "questions": [
+   {
+    "id": "r03-1",
+    "q": "When is the library closed?",
+    "options": [
+     "Saturday and Sunday",
+     "Monday and Tuesday",
+     "Friday afternoon",
+     "Every evening at 3:00"
+    ],
+    "answer": 0,
+    "exp": "'Closed on Saturday and Sunday'"
+   },
+   {
+    "id": "r03-2",
+    "q": "How many books can you borrow?",
+    "options": [
+     "Two",
+     "Three",
+     "Five",
+     "Ten"
+    ],
+    "answer": 1,
+    "exp": "'You can borrow three books for two weeks'"
+   },
+   {
+    "id": "r03-3",
+    "q": "What must people do in the library?",
+    "options": [
+     "Eat lunch",
+     "Talk to friends",
+     "Bring drinks",
+     "Be quiet"
+    ],
+    "answer": 3,
+    "exp": "ป้ายเขียน 'Please be quiet'"
+   },
+   {
+    "id": "r03-4",
+    "q": "A book is three days late. How much must you pay?",
+    "options": [
+     "15 baht",
+     "5 baht",
+     "10 baht",
+     "20 baht"
+    ],
+    "answer": 0,
+    "exp": "ค่าปรับ 5 baht a day ดังนั้น 3 วัน = 15 baht"
+   },
+   {
+    "id": "r03-5",
+    "q": "Where would you most likely see this sign?",
+    "options": [
+     "In a restaurant",
+     "In a library",
+     "At a bus station",
+     "In a hospital"
+    ],
+    "answer": 1,
+    "exp": "เนื้อหาเกี่ยวกับการยืมหนังสือและความเงียบ จึงเป็นป้ายในห้องสมุด"
+   }
+  ]
+ },
+ {
+  "id": "r04",
+  "level": "B2",
+  "title": "Why do we need sleep?",
+  "text": "For many students, sleep is the first thing to go when homework piles up or a video keeps them awake. Yet scientists increasingly agree that sleep is not a waste of time. It is an active process in which the body and brain repair themselves.\n\nDuring deep sleep, the body releases hormones that help children grow and muscles recover. Meanwhile, the brain sorts the information collected during the day, storing important facts in long-term memory and clearing away unnecessary details. Studies show that students who sleep well after studying remember considerably more than those who stay up all night to revise.\n\nLack of sleep, on the other hand, has serious consequences. Tired people concentrate poorly and react slowly. They also become irritable and argue more easily with friends and family. Over a long period, poor sleep may even weaken the immune system, making it easier to catch colds.\n\nChildren aged six to twelve need nine to twelve hours of sleep, whereas teenagers need eight to ten. Unfortunately, many teenagers get far less, partly because their body clocks naturally shift later at this age, and partly because of early school start times and late-night screen use.\n\nSimple habits help: going to bed at the same time every night, keeping phones out of the bedroom, and avoiding sugary drinks in the evening. In short, protecting your sleep is one of the cheapest ways to protect your health and your grades.",
+  "questions": [
+   {
+    "id": "r04-1",
+    "q": "What is the main idea of the passage?",
+    "options": [
+     "Teenagers sleep too little because of their phones.",
+     "Students should never study at night.",
+     "Sleep is an active process that is important for health and learning.",
+     "Sleep is a waste of time that cannot be avoided."
+    ],
+    "answer": 2,
+    "exp": "บทความเริ่มด้วย 'sleep is not a waste of time' และอธิบายประโยชน์ต่อร่างกาย สมอง และการเรียน"
+   },
+   {
+    "id": "r04-2",
+    "q": "According to the passage, what does the brain do during sleep?",
+    "options": [
+     "It sorts information and stores important facts.",
+     "It stops all activity.",
+     "It produces sugar for the body.",
+     "It makes the body clock shift later."
+    ],
+    "answer": 0,
+    "exp": "'the brain sorts the information... storing important facts in long-term memory'"
+   },
+   {
+    "id": "r04-3",
+    "q": "The word 'irritable' in paragraph 3 means",
+    "options": [
+     "very sleepy",
+     "easily annoyed",
+     "extremely clever",
+     "quite silent"
+    ],
+    "answer": 1,
+    "exp": "irritable = หงุดหงิดง่าย ซึ่งสอดคล้องกับ 'argue more easily'"
+   },
+   {
+    "id": "r04-4",
+    "q": "Why do many teenagers sleep less than they need?",
+    "options": [
+     "They need less sleep than children.",
+     "They have no homework.",
+     "Their body clocks shift later, and school starts early.",
+     "They drink too much water."
+    ],
+    "answer": 2,
+    "exp": "'partly because their body clocks naturally shift later... and partly because of early school start times'"
+   },
+   {
+    "id": "r04-5",
+    "q": "Which conclusion is supported by the passage?",
+    "options": [
+     "Children need less than nine hours of sleep.",
+     "Sleeping a lot cures colds.",
+     "Sleep hormones only help adults.",
+     "Staying up all night to revise is probably not the best way to prepare for a test."
+    ],
+    "answer": 3,
+    "exp": "ผลการศึกษาพบว่าคนที่นอนหลับดีหลังอ่านหนังสือจำได้มากกว่าคนที่อดนอนทั้งคืน"
+   }
+  ]
+ },
+ {
+  "id": "r05",
+  "level": "A2",
+  "title": "Sunny Swim School",
+  "text": "SUNNY SWIM SCHOOL\nSummer Swimming Course for Kids (ages 6-12)\n\nLearn to swim with friendly teachers in a safe, clean pool!\n\n- Dates: 1-26 April (Monday to Friday)\n- Time: 9:00-10:00 a.m. for beginners; 10:30-11:30 a.m. for advanced swimmers\n- Price: 2,500 baht for the whole course\n- Each class has only eight children.\n\nSpecial offer: Bring a friend and you will both get 10% off! Sign up before 15 March.\n\nCall 081-555-0123 or visit us at 25 Lake Road, next to the post office.",
+  "questions": [
+   {
+    "id": "r05-1",
+    "q": "Who is the course for?",
+    "options": [
+     "Teenagers and adults",
+     "Children aged 6 to 12",
+     "Only advanced swimmers",
+     "Teachers"
+    ],
+    "answer": 1,
+    "exp": "'Summer Swimming Course for Kids (ages 6-12)'"
+   },
+   {
+    "id": "r05-2",
+    "q": "What time do beginners swim?",
+    "options": [
+     "10:30 to 11:30 a.m.",
+     "8:00 to 9:00 a.m.",
+     "9:00 to 10:00 a.m.",
+     "1:00 to 2:00 p.m."
+    ],
+    "answer": 2,
+    "exp": "'9:00-10:00 a.m. for beginners'"
+   },
+   {
+    "id": "r05-3",
+    "q": "How can a child get a 10% discount?",
+    "options": [
+     "By paying in cash",
+     "By joining the advanced class",
+     "By signing up after 15 March",
+     "By bringing a friend"
+    ],
+    "answer": 3,
+    "exp": "'Bring a friend and you will both get 10% off'"
+   },
+   {
+    "id": "r05-4",
+    "q": "Why does the ad say 'Each class has only eight children'?",
+    "options": [
+     "To show that classes are small, so teachers can give attention",
+     "To say the pool is dirty",
+     "To say the course is cheap",
+     "To say it is only for beginners"
+    ],
+    "answer": 0,
+    "exp": "ห้องเรียนเล็กหมายถึงครูดูแลได้ทั่วถึง เป็นจุดขายของโฆษณา"
+   },
+   {
+    "id": "r05-5",
+    "q": "In the ad, 'advanced swimmers' are swimmers who",
+    "options": [
+     "have not started to swim yet",
+     "are very expensive",
+     "have a high level of skill",
+     "arrive early"
+    ],
+    "answer": 2,
+    "exp": "advanced = ระดับสูง เทียบกับ beginners ซึ่งเป็นผู้เริ่มต้น"
+   }
+  ]
+ },
+ {
+  "id": "r06",
+  "level": "B1",
+  "title": "School builds a roof garden",
+  "text": "Students at Greenfield Secondary School have turned an empty rooftop into a vegetable garden, and the project is already making a difference to the whole community.\n\nThe idea began last year, when a science teacher, Mr Anan, noticed that the roof of the school canteen was hot and unused. With help from forty students and some donations from local shops, the group built wooden boxes, filled them with soil and planted tomatoes, lettuce and herbs. The vegetables are watered with rainwater collected in large tanks.\n\nThe results have surprised everyone. The garden produces about thirty kilos of vegetables a month, and the canteen uses them in its lunches. The roof has also made the classrooms below cooler, so the school spends less on air conditioning. 'At first, some students thought gardening was boring,' said fifteen-year-old Pim. 'Now they compete to see whose tomatoes grow biggest.'\n\nOther schools have noticed. Three of them have already asked Mr Anan for advice, and he plans to hold a workshop next month. 'A garden does not need much space,' he said. 'It needs people who care.'",
+  "questions": [
+   {
+    "id": "r06-1",
+    "q": "What is the article mainly about?",
+    "options": [
+     "A new canteen menu",
+     "A science teacher who is retiring",
+     "A shortage of vegetables",
+     "A roof garden that benefits a school"
+    ],
+    "answer": 3,
+    "exp": "ทั้งบทความพูดถึงสวนบนดาดฟ้าและประโยชน์ที่โรงเรียนได้รับ"
+   },
+   {
+    "id": "r06-2",
+    "q": "What was the roof like before the project?",
+    "options": [
+     "Hot and unused",
+     "Covered with soil",
+     "Full of plants",
+     "Used as a playground"
+    ],
+    "answer": 0,
+    "exp": "'the roof of the school canteen was hot and unused'"
+   },
+   {
+    "id": "r06-3",
+    "q": "Which of these is NOT mentioned as a benefit of the garden?",
+    "options": [
+     "The canteen uses fresh vegetables in lunches.",
+     "Students earn money by selling vegetables.",
+     "The classrooms below are cooler.",
+     "The school spends less on air conditioning."
+    ],
+    "answer": 1,
+    "exp": "บทความไม่ได้พูดถึงการขายผักเพื่อหารายได้ ส่วนข้ออื่นมีระบุไว้"
+   },
+   {
+    "id": "r06-4",
+    "q": "In paragraph 3, 'compete' means",
+    "options": [
+     "share with others",
+     "complain to others",
+     "agree with others",
+     "try to do better than others"
+    ],
+    "answer": 3,
+    "exp": "'compete to see whose tomatoes grow biggest' = แข่งกันว่าใครปลูกได้ใหญ่กว่า"
+   },
+   {
+    "id": "r06-5",
+    "q": "What can we infer about the project?",
+    "options": [
+     "It has become an example that other schools want to follow.",
+     "It was paid for by the government.",
+     "Mr Anan will leave the school soon.",
+     "Students have lost interest in it."
+    ],
+    "answer": 0,
+    "exp": "มีโรงเรียนอื่นสามแห่งขอคำแนะนำ ('Three of them have already asked Mr Anan for advice')"
+   }
+  ]
+ },
+ {
+  "id": "r07",
+  "level": "A2",
+  "title": "The umbrella",
+  "text": "It was raining hard when Tom left school. He opened his blue umbrella and began to walk to the bus stop. On the way, he saw an old woman standing under a small tree. She had no umbrella, and her bag was getting wet.\n\nTom stopped. 'Excuse me,' he said. 'Where are you going?' 'To the market,' she answered. 'It is only five minutes from here.'\n\nTom walked with her all the way and held the umbrella over her head. He got very wet, but he didn't mind. At the market, the woman smiled and said, 'You are a kind boy.' Then she gave him a warm bun from her bag.\n\nTom missed his bus, but he felt happy. The bun was delicious.",
+  "questions": [
+   {
+    "id": "r07-1",
+    "q": "Why was the old woman getting wet?",
+    "options": [
+     "She had dropped her bag.",
+     "She had no umbrella.",
+     "She was standing in a river.",
+     "The tree was very small."
+    ],
+    "answer": 1,
+    "exp": "'She had no umbrella, and her bag was getting wet.'"
+   },
+   {
+    "id": "r07-2",
+    "q": "How did Tom help the woman?",
+    "options": [
+     "He gave her his bag.",
+     "He took her home by bus.",
+     "He walked her to the market under his umbrella.",
+     "He bought her a bun."
+    ],
+    "answer": 2,
+    "exp": "'Tom walked with her all the way and held the umbrella over her head.'"
+   },
+   {
+    "id": "r07-3",
+    "q": "'He didn't mind' means that Tom",
+    "options": [
+     "was not upset",
+     "was not listening",
+     "did not know",
+     "was not careful"
+    ],
+    "answer": 0,
+    "exp": "didn't mind = ไม่ถือสา ไม่รู้สึกแย่ แม้ตัวเองเปียก"
+   },
+   {
+    "id": "r07-4",
+    "q": "What was the result of Tom's help?",
+    "options": [
+     "He lost his umbrella.",
+     "He missed his bus.",
+     "He got a prize at school.",
+     "He became ill."
+    ],
+    "answer": 1,
+    "exp": "'Tom missed his bus, but he felt happy.'"
+   },
+   {
+    "id": "r07-5",
+    "q": "Which word best describes Tom?",
+    "options": [
+     "Careless",
+     "Selfish",
+     "Kind",
+     "Nervous"
+    ],
+    "answer": 2,
+    "exp": "เขาหยุดช่วยหญิงชราโดยยอมเปียกเอง และเธอก็พูดว่า 'You are a kind boy.'"
+   }
+  ]
+ },
+ {
+  "id": "r08",
+  "level": "B1",
+  "title": "Notice: Science Museum trip",
+  "text": "Notice to Parents and Guardians\n\nGrade 8 Trip to the National Science Museum\n\nDate: Friday, 14 February\nDeparture: 7:30 a.m. from the school gate\nReturn: about 4:00 p.m.\n\nAll Grade 8 students will visit the National Science Museum as part of their unit on energy. Students will watch a short film about solar power, take part in two hands-on workshops and complete a worksheet that will be marked by their science teacher.\n\nThe cost is 450 baht per student, which includes the bus, the entrance ticket and a lunch box. Please pay your class teacher by Friday, 31 January. Payments after this date cannot be accepted because the museum needs the final number of students in advance. Students with food allergies should tell their class teacher in writing.\n\nStudents must wear their PE uniform and comfortable shoes. Mobile phones may be used only for taking photographs, and they must be kept in bags during the film and workshops. Please sign the reply slip below and return it with the payment.\n\nIf you have any questions, please contact Ms Suda at the Science Department.\n\nThank you for your cooperation.",
+  "questions": [
+   {
+    "id": "r08-1",
+    "q": "What is the main purpose of this notice?",
+    "options": [
+     "To cancel a school trip",
+     "To announce science test results",
+     "To advertise the museum",
+     "To give parents information about a trip and ask for payment"
+    ],
+    "answer": 3,
+    "exp": "ประกาศแจ้งวัน เวลา ค่าใช้จ่าย และขอให้ชำระเงินและส่งใบตอบรับ"
+   },
+   {
+    "id": "r08-2",
+    "q": "What is included in the 450 baht?",
+    "options": [
+     "Souvenirs and a worksheet",
+     "The bus, the ticket and a lunch box",
+     "A new PE uniform",
+     "A mobile phone"
+    ],
+    "answer": 1,
+    "exp": "'which includes the bus, the entrance ticket and a lunch box'"
+   },
+   {
+    "id": "r08-3",
+    "q": "Why can't late payments be accepted?",
+    "options": [
+     "The teacher will be on holiday.",
+     "The bus will be full.",
+     "The museum needs the final number of students in advance.",
+     "The school wants to save money."
+    ],
+    "answer": 2,
+    "exp": "'because the museum needs the final number of students in advance'"
+   },
+   {
+    "id": "r08-4",
+    "q": "What must students do with their phones during the film and workshops?",
+    "options": [
+     "Use them to take notes",
+     "Give them to the teacher",
+     "Turn them on silent mode",
+     "Keep them in their bags"
+    ],
+    "answer": 3,
+    "exp": "'they must be kept in bags during the film and workshops'"
+   },
+   {
+    "id": "r08-5",
+    "q": "In paragraph 3, 'which' refers to",
+    "options": [
+     "the cost of 450 baht",
+     "the museum",
+     "the class teacher",
+     "the entrance ticket"
+    ],
+    "answer": 0,
+    "exp": "'which includes...' ขยายความถึงค่าใช้จ่าย 450 baht ที่อยู่ก่อนหน้า"
+   }
+  ]
+ },
+ {
+  "id": "r09",
+  "level": "A1",
+  "title": "A note to Dad",
+  "text": "Dad,\n\nI went to football practice at 4 o'clock. Dinner is in the fridge. Please put it in the microwave for two minutes. My homework is finished. I will be home at 6:30. Please don't forget to sign my test paper. It is on the table.\n\nLove,\nBen",
+  "questions": [
+   {
+    "id": "r09-1",
+    "q": "Where is Ben now?",
+    "options": [
+     "At home",
+     "At the table",
+     "At football practice",
+     "In the kitchen"
+    ],
+    "answer": 2,
+    "exp": "'I went to football practice at 4 o'clock.'"
+   },
+   {
+    "id": "r09-2",
+    "q": "Where is the dinner?",
+    "options": [
+     "On the table",
+     "In the microwave",
+     "In Ben's bag",
+     "In the fridge"
+    ],
+    "answer": 3,
+    "exp": "'Dinner is in the fridge.'"
+   },
+   {
+    "id": "r09-3",
+    "q": "What does Ben ask his father to do with the test paper?",
+    "options": [
+     "Sign it",
+     "Read it aloud",
+     "Throw it away",
+     "Take it to school"
+    ],
+    "answer": 0,
+    "exp": "'Please don't forget to sign my test paper.'"
+   },
+   {
+    "id": "r09-4",
+    "q": "What time will Ben come home?",
+    "options": [
+     "4:00",
+     "6:30",
+     "2:00",
+     "7:30"
+    ],
+    "answer": 1,
+    "exp": "'I will be home at 6:30.'"
+   },
+   {
+    "id": "r09-5",
+    "q": "Which sentence is true?",
+    "options": [
+     "Ben has cooked dinner.",
+     "Ben will be home at 4 o'clock.",
+     "The test paper is in the fridge.",
+     "Ben has finished his homework."
+    ],
+    "answer": 3,
+    "exp": "'My homework is finished.'"
+   }
+  ]
+ },
+ {
+  "id": "r10",
+  "level": "B2",
+  "title": "Phones in schools",
+  "text": "Few topics divide teachers, parents and students as sharply as mobile phones in schools. Some countries have introduced complete bans, while others leave the decision to individual schools. Both sides of the debate make reasonable points.\n\nSupporters of a ban argue that phones are the greatest source of distraction in the modern classroom. A single notification can pull a student's attention away from a lesson, and it may take several minutes to refocus. Teachers also report that arguments on social media often spill over into school life.\n\nOpponents, however, point out that phones are also powerful learning tools. Students can look up unfamiliar words, record experiments and practise languages with apps. Parents, too, value the ability to contact their children in an emergency. Moreover, critics argue that a ban teaches nothing: young people will have phones for the rest of their lives, so they must learn to use them responsibly rather than simply being denied access.\n\nA middle path is becoming more popular. In some schools, phones must be switched off and stored in lockers during lessons but may be used at lunchtime. In others, teachers decide when a phone may be used for a specific task. Early evidence suggests that these flexible rules are easier to enforce and cause less resentment.\n\nUltimately, the question may not be whether phones belong in schools, but how, when and for what purpose they should be used.",
+  "questions": [
+   {
+    "id": "r10-1",
+    "q": "What is the main idea of the passage?",
+    "options": [
+     "Phones in schools are debated, and there are arguments on both sides.",
+     "Phones should be banned everywhere.",
+     "Teachers use phones better than students.",
+     "Parents should not contact their children at school."
+    ],
+    "answer": 0,
+    "exp": "ผู้เขียนนำเสนอทั้งฝ่ายสนับสนุนและคัดค้านการห้ามโทรศัพท์ รวมถึงทางสายกลาง"
+   },
+   {
+    "id": "r10-2",
+    "q": "Why do supporters of a ban think phones are harmful in class?",
+    "options": [
+     "They are too expensive.",
+     "They distract students from lessons.",
+     "They damage the school's Wi-Fi.",
+     "They make the teacher tired."
+    ],
+    "answer": 1,
+    "exp": "'A single notification can pull a student's attention away from a lesson'"
+   },
+   {
+    "id": "r10-3",
+    "q": "In paragraph 2, 'spill over into' means",
+    "options": [
+     "be forgotten in",
+     "be cleaned from",
+     "continue and affect",
+     "be printed in"
+    ],
+    "answer": 2,
+    "exp": "spill over = ลุกลามไปส่งผลต่อ เช่น เรื่องทะเลาะบนโซเชียลมีผลต่อชีวิตในโรงเรียน"
+   },
+   {
+    "id": "r10-4",
+    "q": "Which statement would opponents of a ban most likely agree with?",
+    "options": [
+     "Students should learn to use phones responsibly.",
+     "Phones should never be allowed in lessons.",
+     "Phones are only useful for games.",
+     "Teachers should keep all phones in lockers."
+    ],
+    "answer": 0,
+    "exp": "'they must learn to use them responsibly rather than simply being denied access'"
+   },
+   {
+    "id": "r10-5",
+    "q": "What is the writer's attitude toward the topic?",
+    "options": [
+     "Strongly in favour of a ban",
+     "Balanced, showing different views without taking a side",
+     "Strongly against any rules",
+     "Not interested in the topic"
+    ],
+    "answer": 1,
+    "exp": "ผู้เขียนใช้คำเช่น 'Both sides... make reasonable points' และสรุปแบบเป็นกลาง"
+   }
+  ]
+ },
+ {
+  "id": "r11",
+  "level": "B1",
+  "title": "How bees make honey",
+  "text": "Honey bees are among the most hardworking insects on Earth. A single colony can contain up to 50,000 bees, and each has a clear job to do.\n\nThe workers, which are all female, leave the hive every day to look for flowers. They drink a sweet liquid called nectar and carry it back in a special stomach. Back at the hive, other bees take the nectar and pass it from mouth to mouth. During this process, enzymes in their bodies change the nectar into a thicker liquid. The bees then spread it in the wax cells of the honeycomb and fan it with their wings until most of the water has gone. Finally, they seal each cell with wax so that the honey stays fresh.\n\nHoney is the bees' winter food. A hive needs a large amount to survive the cold months, which is why beekeepers take only the extra honey. To make just one kilo, bees must visit about four million flowers.\n\nBees are also important to people in another way. As they move from flower to flower, they spread pollen, which helps plants produce fruit and seeds. Many of the foods we eat, such as apples and almonds, depend on them.",
+  "questions": [
+   {
+    "id": "r11-1",
+    "q": "What is the passage mainly about?",
+    "options": [
+     "How to become a beekeeper",
+     "Why bees sting people",
+     "How honey bees make honey and why they are important",
+     "Where bees spend the winter"
+    ],
+    "answer": 2,
+    "exp": "บทความอธิบายขั้นตอนการทำน้ำผึ้งและความสำคัญของผึ้งต่อพืชและมนุษย์"
+   },
+   {
+    "id": "r11-2",
+    "q": "How do bees remove water from nectar?",
+    "options": [
+     "They drink it again.",
+     "They put it in the sun.",
+     "They mix it with wax.",
+     "They fan it with their wings."
+    ],
+    "answer": 3,
+    "exp": "'fan it with their wings until most of the water has gone'"
+   },
+   {
+    "id": "r11-3",
+    "q": "In paragraph 2, 'seal' means",
+    "options": [
+     "open widely",
+     "close tightly",
+     "clean carefully",
+     "fill slowly"
+    ],
+    "answer": 1,
+    "exp": "seal each cell with wax = ปิดช่องให้สนิทเพื่อให้น้ำผึ้งสด"
+   },
+   {
+    "id": "r11-4",
+    "q": "Why do beekeepers take only the extra honey?",
+    "options": [
+     "Extra honey tastes better.",
+     "The bees do not like sweet food.",
+     "The bees need the rest to survive the winter.",
+     "The hive is too small."
+    ],
+    "answer": 2,
+    "exp": "'A hive needs a large amount to survive the cold months, which is why beekeepers take only the extra honey'"
+   },
+   {
+    "id": "r11-5",
+    "q": "Which statement is true according to the passage?",
+    "options": [
+     "Male bees collect the nectar.",
+     "Bees make honey only for people.",
+     "Bees seal the cells before they change the nectar.",
+     "Worker bees are all female."
+    ],
+    "answer": 3,
+    "exp": "'The workers, which are all female'"
+   }
+  ]
+ },
+ {
+  "id": "r12",
+  "level": "A2",
+  "title": "English camp schedule",
+  "text": "ENGLISH CAMP - DAY 1\n\n8:00  Arrival and name tags\n8:30  Welcome game: 'Find Someone Who...'\n9:30  Group lessons (speaking and listening)\n11:00 Snack break\n11:20 Team challenge: Treasure hunt in English\n12:30 Lunch\n1:30  Drama workshop: make a short play\n3:00  Art time: design a poster\n4:00  Show time! Each team performs its play\n4:45  Clean-up and goodbye song\n5:00  Parents pick up\n\nRemember: Bring a water bottle and a hat. Lunch is provided. Please speak English as much as you can! If it rains, the treasure hunt will be moved into the hall.",
+  "questions": [
+   {
+    "id": "r12-1",
+    "q": "What time does the camp start?",
+    "options": [
+     "8:00",
+     "8:30",
+     "9:30",
+     "11:00"
+    ],
+    "answer": 0,
+    "exp": "ตารางเริ่มที่ '8:00 Arrival and name tags'"
+   },
+   {
+    "id": "r12-2",
+    "q": "What will students do right after lunch?",
+    "options": [
+     "Hunt for treasure",
+     "Design a poster",
+     "Make a short play",
+     "Sing a goodbye song"
+    ],
+    "answer": 2,
+    "exp": "หลัง 12:30 Lunch คือ '1:30 Drama workshop: make a short play'"
+   },
+   {
+    "id": "r12-3",
+    "q": "When do the teams perform?",
+    "options": [
+     "At 3:00",
+     "At 11:20",
+     "At 5:00",
+     "At 4:00"
+    ],
+    "answer": 3,
+    "exp": "'4:00 Show time! Each team performs its play'"
+   },
+   {
+    "id": "r12-4",
+    "q": "What do students need to bring?",
+    "options": [
+     "A water bottle and a hat",
+     "A lunch box",
+     "A costume",
+     "A poster"
+    ],
+    "answer": 0,
+    "exp": "'Bring a water bottle and a hat. Lunch is provided.'"
+   },
+   {
+    "id": "r12-5",
+    "q": "What will happen if it rains?",
+    "options": [
+     "The camp will be cancelled.",
+     "The treasure hunt will be inside the hall.",
+     "Parents will pick students up early.",
+     "The drama workshop will be moved."
+    ],
+    "answer": 1,
+    "exp": "'If it rains, the treasure hunt will be moved into the hall.'"
+   }
+  ]
+ },
+ {
+  "id": "r13",
+  "level": "B1",
+  "title": "Interview with a young inventor",
+  "text": "Interviewer: Today we are talking to Kanya, a fourteen-year-old who has just won a national prize for inventing a low-cost water filter. Kanya, how did you get the idea?\n\nKanya: My grandmother lives in a village where the water is often dirty after floods. I saw her boil water for hours, and I thought, 'There must be an easier way.'\n\nInterviewer: What is the filter made of?\n\nKanya: Mostly things you can find anywhere: sand, small stones, charcoal and a plastic bottle. The charcoal is the key part because it removes bad smells and some chemicals.\n\nInterviewer: Did it work the first time?\n\nKanya: Not at all! The first version was so slow that it took an hour to clean one glass. I tested more than twenty designs before I found one that was both fast and effective.\n\nInterviewer: What did you learn?\n\nKanya: That failing is part of the process. Every failure told me something. Also, I couldn't have done it without my science teacher, who lent me equipment and never told me my idea was silly.\n\nInterviewer: What are your plans now?\n\nKanya: I'd like to make a free guide so that families in other villages can build their own.",
+  "questions": [
+   {
+    "id": "r13-1",
+    "q": "What gave Kanya the idea for her invention?",
+    "options": [
+     "A school science lesson",
+     "A TV programme about floods",
+     "A visit to a factory",
+     "Seeing her grandmother boil dirty water"
+    ],
+    "answer": 3,
+    "exp": "'I saw her boil water for hours, and I thought, There must be an easier way.'"
+   },
+   {
+    "id": "r13-2",
+    "q": "What does the charcoal do?",
+    "options": [
+     "It removes bad smells and some chemicals.",
+     "It makes the water hot.",
+     "It holds the bottle together.",
+     "It makes the filter faster."
+    ],
+    "answer": 0,
+    "exp": "'The charcoal is the key part because it removes bad smells and some chemicals.'"
+   },
+   {
+    "id": "r13-3",
+    "q": "The word 'effective' means",
+    "options": [
+     "very cheap",
+     "working well",
+     "colourful",
+     "famous"
+    ],
+    "answer": 1,
+    "exp": "effective = ได้ผลดี ใช้งานได้จริง"
+   },
+   {
+    "id": "r13-4",
+    "q": "What can we infer about Kanya's first filter?",
+    "options": [
+     "It won the national prize.",
+     "It was made of expensive materials.",
+     "It did not work well because it was too slow.",
+     "It was built by her teacher."
+    ],
+    "answer": 2,
+    "exp": "'The first version was so slow that it took an hour to clean one glass.'"
+   },
+   {
+    "id": "r13-5",
+    "q": "What does Kanya plan to do next?",
+    "options": [
+     "Make a free guide so that other families can build the filter",
+     "Sell the filter in shops",
+     "Move to another village",
+     "Stop inventing things"
+    ],
+    "answer": 0,
+    "exp": "'I'd like to make a free guide so that families in other villages can build their own.'"
+   }
+  ]
+ },
+ {
+  "id": "r14",
+  "level": "A2",
+  "title": "Lost dog poster",
+  "text": "LOST DOG!\n\nHis name is Biscuit. He is a small brown dog with a white spot on his chest and one black ear. He is three years old and very friendly. He was last seen near Rose Park on Sunday afternoon. He was wearing a red collar with a bell.\n\nBiscuit is like a member of our family, and my little sister cries every night. He likes sausages and chasing balls, but he is afraid of loud noises, so please don't shout if you see him. Call softly and give him some water.\n\nIf you find him, please call Mrs Lee on 089-555-0199. There is a reward of 1,000 baht.",
+  "questions": [
+   {
+    "id": "r14-1",
+    "q": "Where was Biscuit last seen?",
+    "options": [
+     "At the market",
+     "Near Rose Park",
+     "Outside a school",
+     "Near a river"
+    ],
+    "answer": 1,
+    "exp": "'He was last seen near Rose Park on Sunday afternoon.'"
+   },
+   {
+    "id": "r14-2",
+    "q": "Which description fits Biscuit?",
+    "options": [
+     "A big black dog with a white ear",
+     "A small white dog with a red tail",
+     "A small brown dog with one black ear",
+     "A brown dog with no collar"
+    ],
+    "answer": 2,
+    "exp": "'a small brown dog with a white spot on his chest and one black ear'"
+   },
+   {
+    "id": "r14-3",
+    "q": "Why should people not shout?",
+    "options": [
+     "Biscuit is sleeping.",
+     "Biscuit does not like children.",
+     "Biscuit cannot hear well.",
+     "Biscuit is afraid of loud noises."
+    ],
+    "answer": 3,
+    "exp": "'he is afraid of loud noises, so please don't shout'"
+   },
+   {
+    "id": "r14-4",
+    "q": "In the poster, 'reward' means",
+    "options": [
+     "a punishment for a mistake",
+     "money given to a person who helps",
+     "a kind of dog food",
+     "a lost thing"
+    ],
+    "answer": 1,
+    "exp": "reward = รางวัลนำจับ เงิน 1,000 baht สำหรับผู้ที่พบสุนัข"
+   },
+   {
+    "id": "r14-5",
+    "q": "Who is Mrs Lee most likely to be?",
+    "options": [
+     "A police officer",
+     "A vet",
+     "Biscuit's owner",
+     "A neighbour who found Biscuit"
+    ],
+    "answer": 2,
+    "exp": "โปสเตอร์ให้โทรหา Mrs Lee และพูดว่า 'our family' จึงอนุมานได้ว่าเธอเป็นเจ้าของ"
+   }
+  ]
+ },
+ {
+  "id": "r15",
+  "level": "A1",
+  "title": "Text messages",
+  "text": "Mia: Hi Ann! Are you free today?\nAnn: Yes, after school. Why?\nMia: Let's go to the new ice cream shop near the station.\nAnn: Great idea! What time?\nMia: At 4:30. I need to go home first.\nAnn: OK. I'll bring my sister too.\nMia: No problem. See you there!",
+  "questions": [
+   {
+    "id": "r15-1",
+    "q": "Where do the girls want to go?",
+    "options": [
+     "To the library",
+     "To the school",
+     "To Ann's house",
+     "To a new ice cream shop"
+    ],
+    "answer": 3,
+    "exp": "'Let's go to the new ice cream shop near the station.'"
+   },
+   {
+    "id": "r15-2",
+    "q": "What time will they meet?",
+    "options": [
+     "4:30",
+     "4:00",
+     "3:30",
+     "5:30"
+    ],
+    "answer": 0,
+    "exp": "'At 4:30.'"
+   },
+   {
+    "id": "r15-3",
+    "q": "Who will Ann bring?",
+    "options": [
+     "Her mother",
+     "Her teacher",
+     "Her sister",
+     "Her dog"
+    ],
+    "answer": 2,
+    "exp": "'I'll bring my sister too.'"
+   },
+   {
+    "id": "r15-4",
+    "q": "What will Mia do before she goes to the shop?",
+    "options": [
+     "Do her homework at school",
+     "Buy some ice cream",
+     "Call her sister",
+     "Go home"
+    ],
+    "answer": 3,
+    "exp": "'I need to go home first.'"
+   },
+   {
+    "id": "r15-5",
+    "q": "How does Ann feel about the plan?",
+    "options": [
+     "She likes it.",
+     "She is angry.",
+     "She is worried.",
+     "She is bored."
+    ],
+    "answer": 0,
+    "exp": "Ann ตอบว่า 'Great idea!' แสดงว่าชอบแผนนี้"
+   }
+  ]
+ },
+ {
+  "id": "r16",
+  "level": "B2",
+  "title": "Plastic in the ocean",
+  "text": "Every year, around eight million tonnes of plastic end up in the world's oceans. Bottles, bags and food wrappers drift for months or years, gradually breaking into tiny pieces called microplastics. These fragments are now found everywhere, from the surface of the Pacific Ocean to the stomachs of deep-sea creatures.\n\nThe damage to wildlife is well documented. Turtles mistake plastic bags for jellyfish, and seabirds feed pieces of plastic to their chicks. Because microplastics are so small, even tiny fish and shellfish swallow them. This matters to humans as well, since the same animals end up on our dinner tables. Scientists are still studying the effect on human health, but microplastics have already been found in our blood.\n\nCleaning the ocean is difficult. Floating barriers and special boats have removed thousands of tonnes of rubbish, but many experts say such efforts treat the symptoms rather than the cause. Most ocean plastic comes from land, carried by rivers and rain from cities where waste is poorly managed. Unless the flow is stopped at its source, cleaning the sea is like mopping the floor while the tap is still running.\n\nFor this reason, attention is turning to prevention. Several countries have banned single-use plastic bags, and many companies are redesigning packaging so that it can be reused or recycled. Individuals can help by carrying a refillable bottle and refusing unnecessary packaging. None of these actions will solve the problem alone, but together they can reduce the plastic that reaches the sea.",
+  "questions": [
+   {
+    "id": "r16-1",
+    "q": "What is the main message of the passage?",
+    "options": [
+     "Turtles are the animals most harmed by plastic.",
+     "Ocean plastic is a serious problem, and stopping it at the source is vital.",
+     "Cleaning boats will soon solve the problem.",
+     "Microplastics are safe for humans."
+    ],
+    "answer": 1,
+    "exp": "บทความอธิบายปัญหา ความยากของการทำความสะอาด และเน้นการป้องกันที่ต้นทาง"
+   },
+   {
+    "id": "r16-2",
+    "q": "Why do turtles eat plastic bags?",
+    "options": [
+     "They are hungry for plastic.",
+     "Their chicks tell them to.",
+     "The bags smell like fish.",
+     "They mistake them for jellyfish."
+    ],
+    "answer": 3,
+    "exp": "'Turtles mistake plastic bags for jellyfish'"
+   },
+   {
+    "id": "r16-3",
+    "q": "'Treat the symptoms rather than the cause' means",
+    "options": [
+     "deal with visible effects but not the real source of the problem",
+     "ask doctors to cure the sea",
+     "clean the sea more often than the land",
+     "ignore the problem completely"
+    ],
+    "answer": 0,
+    "exp": "การเก็บขยะในทะเลคือการแก้ที่ผลลัพธ์ ส่วนต้นเหตุคือขยะจากบนบก"
+   },
+   {
+    "id": "r16-4",
+    "q": "What does the 'mopping the floor' comparison show?",
+    "options": [
+     "Mopping is better than recycling.",
+     "Cleaning is pointless if the source of plastic is not stopped.",
+     "The ocean is as small as a floor.",
+     "Cleaning should be done at home only."
+    ],
+    "answer": 1,
+    "exp": "'Unless the flow is stopped at its source, cleaning the sea is like mopping the floor while the tap is still running.'"
+   },
+   {
+    "id": "r16-5",
+    "q": "Which statement is true according to the passage?",
+    "options": [
+     "Most ocean plastic comes from ships.",
+     "Microplastics are very large pieces.",
+     "Most ocean plastic comes from land.",
+     "All countries have banned plastic."
+    ],
+    "answer": 2,
+    "exp": "'Most ocean plastic comes from land, carried by rivers and rain'"
+   }
+  ]
+ },
+ {
+  "id": "r17",
+  "level": "B1",
+  "title": "A weekend in the village",
+  "text": "Last month, my class visited a farming village in the north for a homestay programme. I was not looking forward to it. I imagined a boring weekend without Wi-Fi, but I was completely wrong.\n\nMy host family, Mr and Mrs Somchai, lived in a wooden house on stilts. When we arrived, Mrs Somchai gave me a glass of cold herbal tea and showed me my room, which had a view of rice fields. At first, I felt shy because I could not understand their local dialect. Then their ten-year-old daughter taught me how to say 'good morning' in her language, and we all laughed.\n\nThe next morning, I woke up at five to the sound of roosters. After breakfast, we worked in the fields, planting rice seedlings in the mud. It was hard work, and my back hurt, but Mr Somchai said I was doing well. In the evening, we cooked dinner together over a fire. It was the best meal I have ever eaten, perhaps because I had helped to make it.\n\nOn the way home, I realised I had not checked my phone for hours. I think the weekend taught me that happiness doesn't need a screen. I can't wait to go back.",
+  "questions": [
+   {
+    "id": "r17-1",
+    "q": "How did the writer feel before the trip?",
+    "options": [
+     "He did not expect to enjoy it.",
+     "He was very excited.",
+     "He was afraid of animals.",
+     "He was too tired to go."
+    ],
+    "answer": 0,
+    "exp": "'I was not looking forward to it. I imagined a boring weekend'"
+   },
+   {
+    "id": "r17-2",
+    "q": "How did the host family's daughter help the writer?",
+    "options": [
+     "She cooked dinner for him.",
+     "She taught him a local greeting.",
+     "She showed him how to plant rice.",
+     "She lent him her phone."
+    ],
+    "answer": 1,
+    "exp": "'their ten-year-old daughter taught me how to say good morning in her language'"
+   },
+   {
+    "id": "r17-3",
+    "q": "In paragraph 3, 'seedlings' are",
+    "options": [
+     "farm tools",
+     "small animals",
+     "young plants",
+     "rice dishes"
+    ],
+    "answer": 2,
+    "exp": "seedlings = ต้นกล้า ซึ่งถูกปลูกลงในโคลนในนาข้าว"
+   },
+   {
+    "id": "r17-4",
+    "q": "Why was dinner 'the best meal' the writer has ever eaten, according to him?",
+    "options": [
+     "It was cooked by a famous chef.",
+     "He was very hungry from the bus.",
+     "It had many kinds of meat.",
+     "He had helped to make it."
+    ],
+    "answer": 3,
+    "exp": "'perhaps because I had helped to make it'"
+   },
+   {
+    "id": "r17-5",
+    "q": "What is the main lesson the writer learned?",
+    "options": [
+     "Farm work is easier than school.",
+     "People can be happy without screens.",
+     "Wi-Fi is not important to teachers.",
+     "Rice grows best in mud."
+    ],
+    "answer": 1,
+    "exp": "'I think the weekend taught me that happiness doesn't need a screen.'"
+   }
+  ]
+ },
+ {
+  "id": "r18",
+  "level": "A2",
+  "title": "Penguins",
+  "text": "Penguins are birds, but they cannot fly. Instead, they are excellent swimmers. Their wings are like short, strong paddles, and their smooth bodies help them move quickly through the water.\n\nMost penguins live in the cold southern half of the world, but not all of them live on ice. Some live on warm beaches in South Africa or on the Galapagos Islands. Penguins eat fish and small sea animals such as krill.\n\nEmperor penguins are the biggest type. They are about one metre tall. In winter, the mother lays one egg and goes to the sea to find food. The father keeps the egg warm on his feet for about two months. He does not eat during this time. When the baby comes out, the mother returns with food.",
+  "questions": [
+   {
+    "id": "r18-1",
+    "q": "What is the passage mainly about?",
+    "options": [
+     "Penguins are the fastest animals in the sea.",
+     "Penguins live only on ice.",
+     "Penguins are birds that swim well and live in different places.",
+     "Penguins cannot be found near people."
+    ],
+    "answer": 2,
+    "exp": "ข้อความอธิบายลักษณะ ที่อยู่ อาหาร และการเลี้ยงลูกของเพนกวิน"
+   },
+   {
+    "id": "r18-2",
+    "q": "What do penguins eat?",
+    "options": [
+     "Grass and seeds",
+     "Insects",
+     "Eggs",
+     "Fish and krill"
+    ],
+    "answer": 3,
+    "exp": "'Penguins eat fish and small sea animals such as krill.'"
+   },
+   {
+    "id": "r18-3",
+    "q": "Who keeps the egg warm?",
+    "options": [
+     "The father emperor penguin",
+     "The mother emperor penguin",
+     "A baby penguin",
+     "Other birds"
+    ],
+    "answer": 0,
+    "exp": "'The father keeps the egg warm on his feet'"
+   },
+   {
+    "id": "r18-4",
+    "q": "The writer says penguins' wings 'are like short, strong paddles'. This means the wings",
+    "options": [
+     "help penguins fly",
+     "keep penguins warm",
+     "help penguins swim",
+     "help penguins climb"
+    ],
+    "answer": 2,
+    "exp": "paddle ใช้พายน้ำ จึงหมายถึงปีกช่วยให้ว่ายน้ำ"
+   },
+   {
+    "id": "r18-5",
+    "q": "Which statement is true?",
+    "options": [
+     "All penguins live on ice.",
+     "Penguins can fly short distances.",
+     "Emperor penguins are the smallest penguins.",
+     "Some penguins live in warm places."
+    ],
+    "answer": 3,
+    "exp": "'Some live on warm beaches in South Africa or on the Galapagos Islands.'"
+   }
+  ]
+ },
+ {
+  "id": "r19",
+  "level": "B1",
+  "title": "New bike lanes open",
+  "text": "Riverside Town opened its first network of bicycle lanes on Monday, after two years of planning and construction. The lanes, which cover 18 kilometres, connect the railway station with the main schools, the market and the river park.\n\nMayor Arisa Wong said the project has two goals: to reduce traffic jams and to make the air cleaner. 'Every morning, hundreds of parents drive their children to school, even when they live less than two kilometres away,' she said. 'If only a quarter of them choose to cycle instead, we will notice the difference immediately.'\n\nNot everyone is happy, however. Some shop owners on Market Street complain that the new lanes have taken away parking spaces. 'My customers cannot park near my shop any more,' said Mr Prasert, who sells fruit. The council has promised to build a new car park behind the market by June, and it will review the situation after six months.\n\nCyclists, on the other hand, are delighted. Fourteen-year-old Nong, who cycles to school, said the old road was frightening because cars passed so close. 'Now I have my own lane painted bright green, and I feel safe,' she said.\n\nThe town will also lend 200 free bicycles to residents who sign up at the library, starting next week.",
+  "questions": [
+   {
+    "id": "r19-1",
+    "q": "What is the article mainly about?",
+    "options": [
+     "The opening of bike lanes and people's reactions",
+     "A new railway station",
+     "Problems with school buses",
+     "A cycling race"
+    ],
+    "answer": 0,
+    "exp": "บทความรายงานการเปิดเลนจักรยานและความเห็นของทั้งผู้เห็นด้วยและไม่เห็นด้วย"
+   },
+   {
+    "id": "r19-2",
+    "q": "Why are some shop owners unhappy?",
+    "options": [
+     "Fewer people are shopping.",
+     "The new lanes have reduced parking spaces.",
+     "The lanes are painted green.",
+     "The market has closed."
+    ],
+    "answer": 1,
+    "exp": "'the new lanes have taken away parking spaces'"
+   },
+   {
+    "id": "r19-3",
+    "q": "What does the mayor hope the lanes will do?",
+    "options": [
+     "Make the town more famous",
+     "Bring more shops to town",
+     "Stop children from walking",
+     "Reduce traffic and make the air cleaner"
+    ],
+    "answer": 3,
+    "exp": "'to reduce traffic jams and to make the air cleaner'"
+   },
+   {
+    "id": "r19-4",
+    "q": "In paragraph 3, 'it' in 'it will review the situation' refers to",
+    "options": [
+     "the council",
+     "the market",
+     "the car park",
+     "the town"
+    ],
+    "answer": 0,
+    "exp": "ประธานของประโยคก่อนหน้าคือ 'The council has promised...' จึง 'it' หมายถึงสภาเมือง"
+   },
+   {
+    "id": "r19-5",
+    "q": "Which statement is true?",
+    "options": [
+     "The lanes are 200 kilometres long.",
+     "Residents will be able to borrow free bicycles.",
+     "Nong dislikes the new lane.",
+     "The car park is already finished."
+    ],
+    "answer": 1,
+    "exp": "'The town will also lend 200 free bicycles to residents who sign up at the library'"
+   }
+  ]
+ },
+ {
+  "id": "r20",
+  "level": "B2",
+  "title": "The hidden value of boredom",
+  "text": "Today, it takes only a few seconds to escape boredom. Whenever we wait for a bus or stand in a queue, we reach for our phones. Yet psychologists are beginning to suggest that this habit may be costing us something valuable.\n\nBoredom, they argue, is the mind's signal that it is not being used in a satisfying way. In one well-known experiment, volunteers were first given a dull task, such as copying numbers from a phone book, and were then asked to think of as many uses for a plastic cup as possible. Those who had done the dull task produced more original ideas than those who had not. The researchers concluded that boredom allows the mind to wander, and a wandering mind makes unexpected connections.\n\nMany creative people describe similar experiences. Writers often report that their best ideas arrive while they are walking, washing dishes or staring out of a train window, rather than while sitting at a desk. In these quiet moments, the brain is not idle; it is organising memories and exploring possibilities in the background.\n\nThis does not mean that boredom is always pleasant. However, it suggests that constant entertainment has a price. If we never allow ourselves to be bored, we may never discover what we would do when no one tells us what to do.\n\nThe next time you are waiting for a friend, perhaps you could try leaving your phone in your pocket. You may be surprised by what your mind comes up with.",
+  "questions": [
+   {
+    "id": "r20-1",
+    "q": "What is the main idea of the passage?",
+    "options": [
+     "Phones are the cause of all boredom.",
+     "Dull tasks should be given to children daily.",
+     "Boredom can be useful because it helps creative thinking.",
+     "Writers should never work at desks."
+    ],
+    "answer": 2,
+    "exp": "ผู้เขียนเสนอว่าความเบื่ออาจช่วยให้เกิดความคิดสร้างสรรค์"
+   },
+   {
+    "id": "r20-2",
+    "q": "What happened in the experiment?",
+    "options": [
+     "People who did a dull task thought of more original ideas.",
+     "People who did a dull task thought of fewer ideas.",
+     "People copied a plastic cup.",
+     "People used phones to find ideas."
+    ],
+    "answer": 0,
+    "exp": "'Those who had done the dull task produced more original ideas'"
+   },
+   {
+    "id": "r20-3",
+    "q": "In paragraph 3, 'idle' means",
+    "options": [
+     "very busy",
+     "doing nothing",
+     "very tired",
+     "badly damaged"
+    ],
+    "answer": 1,
+    "exp": "'the brain is not idle; it is organising memories' คือสมองยังทำงานอยู่ จึง idle = ไม่ได้ทำอะไร"
+   },
+   {
+    "id": "r20-4",
+    "q": "Why does the writer mention writers who get ideas while walking or washing dishes?",
+    "options": [
+     "To show that writers dislike desks",
+     "To explain how to wash dishes",
+     "To give examples of ideas coming in quiet moments",
+     "To prove that walking is dangerous"
+    ],
+    "answer": 2,
+    "exp": "ผู้เขียนยกตัวอย่างนักเขียนเพื่อสนับสนุนว่าช่วงเวลาเงียบ ๆ ก่อให้เกิดไอเดีย"
+   },
+   {
+    "id": "r20-5",
+    "q": "Which statement would the writer most likely agree with?",
+    "options": [
+     "Boredom is always enjoyable.",
+     "Children should be left alone for hours.",
+     "Phones should be banned in all places.",
+     "Constant entertainment may reduce chances for creative thinking."
+    ],
+    "answer": 3,
+    "exp": "'constant entertainment has a price' หมายถึงอาจทำให้เสียโอกาสคิดสร้างสรรค์"
+   }
+  ]
+ }
+];
+
+</script>
+<script>
+window.EXAM_DATA = window.EXAM_DATA || {};
+window.EXAM_DATA.cloze = [
+ {
+  "id": "z01",
+  "level": "B1",
+  "title": "A Rainy Saturday",
+  "text": "Last Saturday it was raining heavily, so Mina {1} to stay at home instead of going to the park. She was bored, so she decided to clean her room. While she was moving the old boxes under her bed, she {2} a small notebook that belonged to her grandmother. {3} she opened it, she saw dozens of recipes written in beautiful handwriting. Mina had never cooked anything difficult, but the cake on the first page looked so simple {4} she wanted to try it. She went to the kitchen and checked the cupboards. There was {5} flour, so she had to borrow some from her neighbour. Two hours later, the whole house smelled of chocolate. Her parents were amazed when they came home and found a warm cake on the table. 'You should cook more often,' her father said with a smile. Mina laughed and promised to try another recipe the following weekend.",
+  "questions": [
+   {
+    "id": "z01-1",
+    "n": 1,
+    "options": [
+     "has",
+     "must",
+     "had",
+     "will"
+    ],
+    "answer": 2,
+    "exp": "เรื่องเล่าในอดีต (Last Saturday) ใช้ had to + V1 แปลว่า 'ต้อง' ในอดีต"
+   },
+   {
+    "id": "z01-2",
+    "n": 2,
+    "options": [
+     "found",
+     "finds",
+     "find",
+     "finding"
+    ],
+    "answer": 0,
+    "exp": "เหตุการณ์ในอดีตที่เกิดขึ้นขณะอีกเหตุการณ์ดำเนินอยู่ ใช้ Past Simple: found"
+   },
+   {
+    "id": "z01-3",
+    "n": 3,
+    "options": [
+     "Unless",
+     "Although",
+     "Until",
+     "As soon as"
+    ],
+    "answer": 3,
+    "exp": "'As soon as she opened it, she saw...' แปลว่า ทันทีที่เปิด ลำดับเหตุการณ์สมเหตุสมผล"
+   },
+   {
+    "id": "z01-4",
+    "n": 4,
+    "options": [
+     "which",
+     "that",
+     "what",
+     "because"
+    ],
+    "answer": 1,
+    "exp": "โครงสร้าง so + adjective + that + clause แปลว่า ...มากจนกระทั่ง..."
+   },
+   {
+    "id": "z01-5",
+    "n": 5,
+    "options": [
+     "too many",
+     "not enough",
+     "a few",
+     "several"
+    ],
+    "answer": 1,
+    "exp": "flour เป็นนามนับไม่ได้ จึงใช้ not enough ได้ ส่วน many/few/several ใช้กับนามนับได้"
+   }
+  ]
+ },
+ {
+  "id": "z02",
+  "level": "A1",
+  "title": "My Pet Cat",
+  "text": "I {1} a cat. Her name is Lulu. She is two years old and she {2} white fur and green eyes. Lulu likes {3} milk and sleeping on my bed. Every morning she waits for me {4} the door. After school, we play together in the garden. I love her very much, and she is {5} best friend.",
+  "questions": [
+   {
+    "id": "z02-1",
+    "n": 1,
+    "options": [
+     "has",
+     "am",
+     "is",
+     "have"
+    ],
+    "answer": 3,
+    "exp": "ประธาน I ใช้ have เพื่อบอกการเป็นเจ้าของ"
+   },
+   {
+    "id": "z02-2",
+    "n": 2,
+    "options": [
+     "has",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 0,
+    "exp": "ประธาน she เอกพจน์ ใช้ has"
+   },
+   {
+    "id": "z02-3",
+    "n": 3,
+    "options": [
+     "drink",
+     "to drinks",
+     "drinking",
+     "drinks"
+    ],
+    "answer": 2,
+    "exp": "like + V-ing ใช้บอกสิ่งที่ชอบทำ"
+   },
+   {
+    "id": "z02-4",
+    "n": 4,
+    "options": [
+     "in",
+     "of",
+     "by",
+     "at"
+    ],
+    "answer": 3,
+    "exp": "wait at the door แปลว่า รอที่ประตู ใช้ at กับจุดสถานที่"
+   },
+   {
+    "id": "z02-5",
+    "n": 5,
+    "options": [
+     "me",
+     "my",
+     "mine",
+     "I"
+    ],
+    "answer": 1,
+    "exp": "หน้านาม best friend ต้องใช้ possessive adjective คือ my"
+   }
+  ]
+ },
+ {
+  "id": "z03",
+  "level": "A2",
+  "title": "A Birthday Reply",
+  "text": "Dear Tom,\nThank you for your invitation to your birthday party on Sunday. I would love to come, but I {1} a problem. My cousins are visiting us this weekend, and my mother wants me to stay with them. {2} I asked her, she said I could bring them to your house if you don't mind. They are very friendly and they {3} speak a little Thai. Would it be OK {4} five people to come instead of one? I can also bring some snacks and games so that everyone {5} a good time. Please let me know soon.\nBest wishes,\nBen",
+  "questions": [
+   {
+    "id": "z03-1",
+    "n": 1,
+    "options": [
+     "am having",
+     "had",
+     "have",
+     "will have"
+    ],
+    "answer": 2,
+    "exp": "have a problem เป็น stative verb ใช้ Present Simple ไม่ใช้ continuous"
+   },
+   {
+    "id": "z03-2",
+    "n": 2,
+    "options": [
+     "When",
+     "While",
+     "Until",
+     "Unless"
+    ],
+    "answer": 0,
+    "exp": "When + Past Simple ใช้บอกว่าตอนที่ถามแม่ แม่ก็ตอบ"
+   },
+   {
+    "id": "z03-3",
+    "n": 3,
+    "options": [
+     "can",
+     "does",
+     "are",
+     "to"
+    ],
+    "answer": 0,
+    "exp": "can + V1 แปลว่า สามารถ พูดภาษาไทยได้นิดหน่อย"
+   },
+   {
+    "id": "z03-4",
+    "n": 4,
+    "options": [
+     "to",
+     "of",
+     "for",
+     "with"
+    ],
+    "answer": 2,
+    "exp": "It would be OK for + คน + to V ใช้ for บอกผู้กระทำ"
+   },
+   {
+    "id": "z03-5",
+    "n": 5,
+    "options": [
+     "have",
+     "has",
+     "having",
+     "to have"
+    ],
+    "answer": 1,
+    "exp": "everyone เป็นเอกพจน์ จึงใช้กริยา has"
+   }
+  ]
+ },
+ {
+  "id": "z04",
+  "level": "B2",
+  "title": "Cars Out, Bikes In",
+  "text": "Last month, the small town of Rivermouth {1} a bold experiment: the main shopping street was closed to traffic every Saturday. The idea came from a group of students who surveyed residents last spring and presented their findings to the council. At first, many shop owners were {2} the plan, fearing that customers would stay away. However, the results have surprised almost everyone. According to the council, the number of visitors has risen {3} 30 percent, and several cafes report that they have never been so busy. Children can now cycle safely, and musicians have started performing on the pavement, which gives the street a lively atmosphere. Not everyone is happy, {4}. Elderly residents complain that it has become harder to reach the pharmacy, and delivery drivers must {5} their schedules. The council has promised to provide a free minibus service and to listen carefully to these concerns before deciding whether the scheme should become permanent next year. Meanwhile, neighbouring towns are watching closely, and two of them are already planning similar projects of their own. The mayor has said that, whatever the final decision is, the experiment has already brought the community closer together and reminded everyone how pleasant a quiet street can be.",
+  "questions": [
+   {
+    "id": "z04-1",
+    "n": 1,
+    "options": [
+     "has launched",
+     "was launching",
+     "launches",
+     "launched"
+    ],
+    "answer": 3,
+    "exp": "Last month ระบุเวลาในอดีตชัดเจน ใช้ Past Simple: launched"
+   },
+   {
+    "id": "z04-2",
+    "n": 2,
+    "options": [
+     "opposed",
+     "opposite",
+     "against",
+     "contrary"
+    ],
+    "answer": 2,
+    "exp": "be against the plan แปลว่า คัดค้านแผน ส่วน opposed ต้องตามด้วย to"
+   },
+   {
+    "id": "z04-3",
+    "n": 3,
+    "options": [
+     "by",
+     "with",
+     "in",
+     "at"
+    ],
+    "answer": 0,
+    "exp": "rise by + จำนวน บอกปริมาณที่เพิ่มขึ้น"
+   },
+   {
+    "id": "z04-4",
+    "n": 4,
+    "options": [
+     "however",
+     "otherwise",
+     "therefore",
+     "though"
+    ],
+    "answer": 3,
+    "exp": "though ท้ายประโยคแปลว่า 'แต่ก็นะ' แสดงความขัดแย้งเล็กน้อย"
+   },
+   {
+    "id": "z04-5",
+    "n": 5,
+    "options": [
+     "adopt",
+     "adjust",
+     "apply",
+     "adore"
+    ],
+    "answer": 1,
+    "exp": "adjust their schedules แปลว่า ปรับตารางเวลา เป็น collocation ที่ถูกต้อง"
+   }
+  ]
+ },
+ {
+  "id": "z05",
+  "level": "B1",
+  "title": "Marie Curie",
+  "text": "Marie Curie was born in Warsaw in 1867. Because women {1} not allowed to study at university in Poland at that time, she moved to Paris in 1891. She worked very hard, and she {2} her degrees in physics and mathematics within a few years. In Paris she met Pierre Curie, a scientist {3} became her husband in 1895. Together they studied radioactivity, a word that Marie herself invented. In 1903 they shared the Nobel Prize in Physics, and she became the first woman {4} this award. Sadly, Pierre died in a street accident in 1906, but Marie continued their research alone. In 1911 she received a second Nobel Prize, this time in Chemistry. During the First World War she helped doctors by developing mobile X-ray machines, {5} were used to examine wounded soldiers. She died in 1934, but her discoveries are still important in medicine today.",
+  "questions": [
+   {
+    "id": "z05-1",
+    "n": 1,
+    "options": [
+     "was",
+     "were",
+     "are",
+     "been"
+    ],
+    "answer": 1,
+    "exp": "women เป็นพหูพจน์ในอดีต ใช้ were not allowed (passive)"
+   },
+   {
+    "id": "z05-2",
+    "n": 2,
+    "options": [
+     "earns",
+     "has earned",
+     "was earned",
+     "earned"
+    ],
+    "answer": 3,
+    "exp": "เหตุการณ์ในอดีตที่จบแล้ว ใช้ Past Simple: earned"
+   },
+   {
+    "id": "z05-3",
+    "n": 3,
+    "options": [
+     "who",
+     "which",
+     "whose",
+     "what"
+    ],
+    "answer": 0,
+    "exp": "who ใช้แทนคน (a scientist) และเป็นประธานของ became"
+   },
+   {
+    "id": "z05-4",
+    "n": 4,
+    "options": [
+     "winning",
+     "for winning",
+     "to win",
+     "to won"
+    ],
+    "answer": 2,
+    "exp": "the first woman to + V1 ใช้บอกคนแรกที่ทำสิ่งนั้น"
+   },
+   {
+    "id": "z05-5",
+    "n": 5,
+    "options": [
+     "what",
+     "who",
+     "where",
+     "which"
+    ],
+    "answer": 3,
+    "exp": "which ใช้แทนสิ่งของ (machines) ใน non-defining clause หลังจุลภาค"
+   }
+  ]
+ },
+ {
+  "id": "z06",
+  "level": "A2",
+  "title": "How to Make a Paper Plane",
+  "text": "Making a paper plane is easy and fun. First, take a sheet of A4 paper and fold {1} in half lengthwise. Then open it again so that there is a line in the middle. Next, fold the two top corners {2} the centre line. You will see a shape like a house. After that, fold both sides again toward the middle, and fold the plane in half. Finally, make the wings by folding each side down. Make sure {3} the folds are sharp and straight, because this helps the plane fly better. To throw it, hold the plane under its body and push it gently {4} the air. If it falls quickly, you may need {5} the wings a little. Now you are ready to race your friends!",
+  "questions": [
+   {
+    "id": "z06-1",
+    "n": 1,
+    "options": [
+     "them",
+     "it",
+     "him",
+     "itself"
+    ],
+    "answer": 1,
+    "exp": "แทน a sheet of paper (เอกพจน์ สิ่งของ) ใช้ it เป็นกรรม"
+   },
+   {
+    "id": "z06-2",
+    "n": 2,
+    "options": [
+     "at",
+     "for",
+     "to",
+     "by"
+    ],
+    "answer": 2,
+    "exp": "fold ... to the centre line แปลว่า พับเข้าหาเส้นกลาง"
+   },
+   {
+    "id": "z06-3",
+    "n": 3,
+    "options": [
+     "that",
+     "what",
+     "who",
+     "whether"
+    ],
+    "answer": 0,
+    "exp": "make sure that + clause แปลว่า ให้แน่ใจว่า..."
+   },
+   {
+    "id": "z06-4",
+    "n": 4,
+    "options": [
+     "into",
+     "in",
+     "to",
+     "among"
+    ],
+    "answer": 0,
+    "exp": "push ... into the air แปลว่า ดันเข้าไปในอากาศ แสดงทิศทางการเคลื่อนที่"
+   },
+   {
+    "id": "z06-5",
+    "n": 5,
+    "options": [
+     "bend",
+     "bending",
+     "to bend",
+     "bent"
+    ],
+    "answer": 2,
+    "exp": "need + to V1 แปลว่า จำเป็นต้อง..."
+   }
+  ]
+ },
+ {
+  "id": "z07",
+  "level": "A1",
+  "title": "At the Market",
+  "text": "Ann and her mother {1} at the market. Ann wants some apples, but her mother says, 'We have {2} apples at home. Let's buy oranges.' The oranges {3} fresh and sweet. 'How much are they?' Ann asks. 'Forty baht {4} kilo,' says the seller. Her mother buys two kilos and Ann carries {5} home.",
+  "questions": [
+   {
+    "id": "z07-1",
+    "n": 1,
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 1,
+    "exp": "ประธาน Ann and her mother เป็นพหูพจน์ ใช้ are"
+   },
+   {
+    "id": "z07-2",
+    "n": 2,
+    "options": [
+     "any",
+     "much",
+     "a",
+     "a lot of"
+    ],
+    "answer": 3,
+    "exp": "apples นับได้พหูพจน์ในประโยคบอกเล่า ใช้ a lot of ได้ ส่วน any/much ไม่เหมาะ"
+   },
+   {
+    "id": "z07-3",
+    "n": 3,
+    "options": [
+     "looks",
+     "watch",
+     "look",
+     "see"
+    ],
+    "answer": 2,
+    "exp": "look + adjective แปลว่า ดูเหมือน ประธานพหูพจน์ใช้ look"
+   },
+   {
+    "id": "z07-4",
+    "n": 4,
+    "options": [
+     "a",
+     "an",
+     "some",
+     "any"
+    ],
+    "answer": 0,
+    "exp": "a kilo แปลว่า กิโลละ (ต่อหนึ่งกิโล) kilo ขึ้นต้นด้วยพยัญชนะจึงใช้ a"
+   },
+   {
+    "id": "z07-5",
+    "n": 5,
+    "options": [
+     "they",
+     "their",
+     "it",
+     "them"
+    ],
+    "answer": 3,
+    "exp": "เป็นกรรมของ carries และแทน oranges (พหูพจน์) จึงใช้ them"
+   }
+  ]
+ },
+ {
+  "id": "z08",
+  "level": "B1",
+  "title": "A Letter of Complaint",
+  "text": "Dear Sir or Madam,\nI am writing to {1} about the English course I attended at your language centre last month. When I registered, the brochure promised that classes would have no {2} than twelve students. In fact, there were nearly twenty people in my class, so the teacher hardly ever had time to answer individual questions. Moreover, the course books were out of date, and the air conditioning {3} down during the second week. I explained these problems to the receptionist on three occasions, but nobody contacted me, and the teacher never apologised for the poor conditions. I have {4} studied at several schools, and I have never had such a disappointing experience before. I would therefore be grateful if you could return part of my fee. I look forward to {5} from you soon.\nYours faithfully,\nSomchai Rattana",
+  "questions": [
+   {
+    "id": "z08-1",
+    "n": 1,
+    "options": [
+     "complaining",
+     "complain",
+     "complaint",
+     "complained"
+    ],
+    "answer": 1,
+    "exp": "I am writing to + V1 ใช้บอกจุดประสงค์ของจดหมาย"
+   },
+   {
+    "id": "z08-2",
+    "n": 2,
+    "options": [
+     "most",
+     "more",
+     "many",
+     "much"
+    ],
+    "answer": 1,
+    "exp": "no more than แปลว่า ไม่เกิน ใช้บอกจำนวนสูงสุด"
+   },
+   {
+    "id": "z08-3",
+    "n": 3,
+    "options": [
+     "broken",
+     "break",
+     "breaking",
+     "broke"
+    ],
+    "answer": 3,
+    "exp": "เหตุการณ์ในอดีต ใช้ Past Simple ของ break down คือ broke down"
+   },
+   {
+    "id": "z08-4",
+    "n": 4,
+    "options": [
+     "already",
+     "yet",
+     "ago",
+     "still"
+    ],
+    "answer": 0,
+    "exp": "already ใช้ในประโยคบอกเล่า Present Perfect ส่วน yet ใช้ในปฏิเสธ/คำถาม"
+   },
+   {
+    "id": "z08-5",
+    "n": 5,
+    "options": [
+     "hear",
+     "heard",
+     "hearing",
+     "to hear"
+    ],
+    "answer": 2,
+    "exp": "look forward to + V-ing โดย to เป็น preposition"
+   }
+  ]
+ },
+ {
+  "id": "z09",
+  "level": "A2",
+  "title": "My Grandmother's Village",
+  "text": "My grandmother lives {1} a small village in the north of Thailand. It is surrounded by green mountains, so the air is cool and fresh all year. There {2} only about fifty houses, and everybody knows each other. In the morning, farmers walk to their fields {3} baskets on their backs. In the evening, the children play football near the temple until it gets dark. I visit the village every holiday because I love the food. My grandmother is {4} best cook I know, and her fried rice is delicious. She always makes {5} delicious for me when I arrive. I wish I could stay there longer.",
+  "questions": [
+   {
+    "id": "z09-1",
+    "n": 1,
+    "options": [
+     "at",
+     "on",
+     "by",
+     "in"
+    ],
+    "answer": 3,
+    "exp": "live in + หมู่บ้าน/เมือง ใช้ in กับพื้นที่ขนาดใหญ่"
+   },
+   {
+    "id": "z09-2",
+    "n": 2,
+    "options": [
+     "is",
+     "are",
+     "have",
+     "has"
+    ],
+    "answer": 1,
+    "exp": "There are + นามพหูพจน์ (houses)"
+   },
+   {
+    "id": "z09-3",
+    "n": 3,
+    "options": [
+     "by",
+     "for",
+     "with",
+     "of"
+    ],
+    "answer": 2,
+    "exp": "with + สิ่งของ แปลว่า ถือ/มี...ติดตัว"
+   },
+   {
+    "id": "z09-4",
+    "n": 4,
+    "options": [
+     "the",
+     "a",
+     "an",
+     "some"
+    ],
+    "answer": 0,
+    "exp": "the + superlative (best) ใช้ the นำหน้าเสมอ"
+   },
+   {
+    "id": "z09-5",
+    "n": 5,
+    "options": [
+     "something",
+     "anything",
+     "nothing",
+     "some"
+    ],
+    "answer": 0,
+    "exp": "something + adjective ใช้ในประโยคบอกเล่า แปลว่า บางสิ่ง"
+   }
+  ]
+ },
+ {
+  "id": "z10",
+  "level": "B2",
+  "title": "Why Do We Sleep?",
+  "text": "Scientists have been studying sleep for more than a century, yet many questions remain unanswered. What is certain is that sleep is not a waste of time; {1}, it is essential for both body and mind. During the night, the brain repeats the events of the day and decides which memories are worth {2}. That is why students who sleep well tend to perform better in exams than those who stay up late studying. Sleep also helps the body repair itself and keeps the immune system strong. People who regularly sleep less than six hours are more likely {3} illnesses such as colds, and they often find it hard to concentrate. Teenagers need especially long periods of rest, usually between eight and ten hours, {4} their bodies are growing rapidly. Unfortunately, many young people go to bed late because they spend hours on their phones. Experts advise switching off all screens an hour before bedtime, since the bright light can {5} the production of a chemical that makes us feel sleepy. Establishing a regular routine, avoiding heavy meals at night, and keeping the bedroom quiet and dark are other simple ways to improve the quality of sleep. In short, a good night's rest is one of the cheapest and most effective ways of staying healthy.",
+  "questions": [
+   {
+    "id": "z10-1",
+    "n": 1,
+    "options": [
+     "for instance",
+     "as a result",
+     "on the contrary",
+     "at least"
+    ],
+    "answer": 2,
+    "exp": "ประโยคหลังขัดแย้งกับประโยคก่อน (ไม่ใช่เสียเวลา แต่จำเป็น) ใช้ on the contrary"
+   },
+   {
+    "id": "z10-2",
+    "n": 2,
+    "options": [
+     "to keep",
+     "keeping",
+     "keep",
+     "kept"
+    ],
+    "answer": 1,
+    "exp": "be worth + V-ing แปลว่า คุ้มค่าที่จะ..."
+   },
+   {
+    "id": "z10-3",
+    "n": 3,
+    "options": [
+     "catching",
+     "catch",
+     "caught",
+     "to catch"
+    ],
+    "answer": 3,
+    "exp": "be more likely + to V1 แปลว่า มีแนวโน้มที่จะ..."
+   },
+   {
+    "id": "z10-4",
+    "n": 4,
+    "options": [
+     "although",
+     "unless",
+     "because",
+     "so"
+    ],
+    "answer": 2,
+    "exp": "บอกเหตุผลที่วัยรุ่นต้องนอนนาน คือร่างกายกำลังเติบโต จึงใช้ because"
+   },
+   {
+    "id": "z10-5",
+    "n": 5,
+    "options": [
+     "delay",
+     "defend",
+     "devote",
+     "deny"
+    ],
+    "answer": 0,
+    "exp": "delay the production แปลว่า ทำให้การผลิตช้าลง สมเหตุสมผลในบริบท"
+   }
+  ]
+ },
+ {
+  "id": "z11",
+  "level": "B1",
+  "title": "The Lost Wallet",
+  "text": "On his way to school, Arthit noticed a brown wallet lying on the pavement. He picked it up and looked inside. There was a lot of money, a bus card and an identity card with a young woman's photo. 'She must be very worried,' he thought. He {1} have kept the money, but it was not his, so he decided to take it to the police station. The officer thanked him and called the owner, {2} name was Kanya. Half an hour later, she arrived, out of breath. She explained that she had {3} her wallet while running for the bus. Kanya was so grateful that she offered Arthit a reward, but he refused {4} it. 'I only did what anyone would have done,' he said. The next day, the school principal announced his honesty in front of everyone. Arthit felt a little embarrassed, but he was also proud. He realised that honesty was far more valuable {5} any amount of money.",
+  "questions": [
+   {
+    "id": "z11-1",
+    "n": 1,
+    "options": [
+     "can",
+     "will",
+     "must",
+     "could"
+    ],
+    "answer": 3,
+    "exp": "could have + V3 แปลว่า น่าจะทำได้ (แต่ไม่ได้ทำ)"
+   },
+   {
+    "id": "z11-2",
+    "n": 2,
+    "options": [
+     "who",
+     "whose",
+     "which",
+     "that"
+    ],
+    "answer": 1,
+    "exp": "whose + noun แสดงความเป็นเจ้าของ (whose name = ชื่อของเธอ)"
+   },
+   {
+    "id": "z11-3",
+    "n": 3,
+    "options": [
+     "drop",
+     "dropped",
+     "dropping",
+     "drops"
+    ],
+    "answer": 1,
+    "exp": "had + V3 (Past Perfect) ของ drop คือ dropped"
+   },
+   {
+    "id": "z11-4",
+    "n": 4,
+    "options": [
+     "taking",
+     "take",
+     "took",
+     "to take"
+    ],
+    "answer": 3,
+    "exp": "refuse + to V1 แปลว่า ปฏิเสธที่จะ..."
+   },
+   {
+    "id": "z11-5",
+    "n": 5,
+    "options": [
+     "than",
+     "as",
+     "that",
+     "from"
+    ],
+    "answer": 0,
+    "exp": "more valuable than ใช้เปรียบเทียบขั้นกว่า"
+   }
+  ]
+ },
+ {
+  "id": "z12",
+  "level": "A2",
+  "title": "At the Cafe",
+  "text": "Pim and Nok met at a cafe after school. Pim was very hungry, so she {1} a sandwich and a glass of orange juice. Nok wasn't hungry, so she only had a cup of tea. 'What are you going to do {2} Sunday?' Pim asked. 'I'm not sure,' said Nok. 'I {3} go to the cinema with my brother. Would you like to come?' Pim thought for a moment. 'I'd love to, but I have to look {4} my little sister in the morning. Is the afternoon OK?' 'The afternoon is fine,' Nok said. 'The film starts at four o'clock, {5} we should meet at half past three.' They finished their drinks, paid the bill and went home happily.",
+  "questions": [
+   {
+    "id": "z12-1",
+    "n": 1,
+    "options": [
+     "orders",
+     "ordering",
+     "ordered",
+     "has ordered"
+    ],
+    "answer": 2,
+    "exp": "เล่าเหตุการณ์ในอดีต ใช้ Past Simple: ordered"
+   },
+   {
+    "id": "z12-2",
+    "n": 2,
+    "options": [
+     "at",
+     "in",
+     "by",
+     "on"
+    ],
+    "answer": 3,
+    "exp": "ใช้ on กับวันในสัปดาห์ เช่น on Sunday"
+   },
+   {
+    "id": "z12-3",
+    "n": 3,
+    "options": [
+     "am",
+     "might",
+     "does",
+     "to"
+    ],
+    "answer": 1,
+    "exp": "might + V1 แปลว่า อาจจะ ใช้บอกความไม่แน่ใจ (สอดคล้องกับ I'm not sure)"
+   },
+   {
+    "id": "z12-4",
+    "n": 4,
+    "options": [
+     "for",
+     "at",
+     "after",
+     "up"
+    ],
+    "answer": 2,
+    "exp": "look after แปลว่า ดูแล (phrasal verb)"
+   },
+   {
+    "id": "z12-5",
+    "n": 5,
+    "options": [
+     "so",
+     "because",
+     "but",
+     "although"
+    ],
+    "answer": 0,
+    "exp": "ประโยคหลังเป็นผลของประโยคแรก ใช้ so แปลว่า ดังนั้น"
+   }
+  ]
+ },
+ {
+  "id": "z13",
+  "level": "A1",
+  "title": "My School Day",
+  "text": "I go to school by bus. School starts {1} eight o'clock. My favourite subject is English because my teacher is very kind. At lunch, I eat noodles {2} my friends. We usually sit under a big tree. After lunch, we {3} football for twenty minutes. School finishes at four, and I {4} home at five. I do my homework, and then I watch TV {5} I go to bed.",
+  "questions": [
+   {
+    "id": "z13-1",
+    "n": 1,
+    "options": [
+     "at",
+     "in",
+     "on",
+     "to"
+    ],
+    "answer": 0,
+    "exp": "ใช้ at กับเวลาเป๊ะ เช่น at eight o'clock"
+   },
+   {
+    "id": "z13-2",
+    "n": 2,
+    "options": [
+     "by",
+     "at",
+     "with",
+     "for"
+    ],
+    "answer": 2,
+    "exp": "eat with my friends แปลว่า กินกับเพื่อน"
+   },
+   {
+    "id": "z13-3",
+    "n": 3,
+    "options": [
+     "plays",
+     "play",
+     "playing",
+     "to play"
+    ],
+    "answer": 1,
+    "exp": "ประธาน we ใช้กริยา play (Present Simple)"
+   },
+   {
+    "id": "z13-4",
+    "n": 4,
+    "options": [
+     "gets",
+     "getting",
+     "got",
+     "get"
+    ],
+    "answer": 3,
+    "exp": "ประธาน I ใช้ get home แปลว่า ถึงบ้าน"
+   },
+   {
+    "id": "z13-5",
+    "n": 5,
+    "options": [
+     "during",
+     "since",
+     "until",
+     "because"
+    ],
+    "answer": 2,
+    "exp": "watch TV until I go to bed แปลว่า ดูทีวีจนกระทั่งไปนอน"
+   }
+  ]
+ },
+ {
+  "id": "z14",
+  "level": "B1",
+  "title": "Tips for Learning English",
+  "text": "Many students say that English is difficult, but with the right habits anyone can improve. First of all, try to practise a little every day {1} studying for hours once a week. Short regular sessions help your brain remember new words. Second, do not be afraid of making mistakes. Everybody makes them, and they are {2} natural part of learning a language. Third, listen to songs or watch films in English and {3} down any new expressions you hear. If you don't understand a word, try to guess its meaning from the context before you look it up. Fourth, find a speaking partner. Talking to a friend, even for ten minutes, will make you feel more confident, and you {4} notice progress very quickly. Finally, set small goals, such as learning five new words each day, and reward yourself when you reach them. If you keep going, you will be surprised at {5} much you can achieve in only three months.",
+  "questions": [
+   {
+    "id": "z14-1",
+    "n": 1,
+    "options": [
+     "instead of",
+     "in spite of",
+     "because of",
+     "except"
+    ],
+    "answer": 0,
+    "exp": "instead of + V-ing แปลว่า แทนที่จะ..."
+   },
+   {
+    "id": "z14-2",
+    "n": 2,
+    "options": [
+     "an",
+     "the",
+     "some",
+     "a"
+    ],
+    "answer": 3,
+    "exp": "natural ขึ้นต้นด้วยพยัญชนะ /n/ และเป็นนามนับได้เอกพจน์ จึงใช้ a"
+   },
+   {
+    "id": "z14-3",
+    "n": 3,
+    "options": [
+     "pull",
+     "write",
+     "turn",
+     "fall"
+    ],
+    "answer": 1,
+    "exp": "write down แปลว่า จดบันทึก (phrasal verb)"
+   },
+   {
+    "id": "z14-4",
+    "n": 4,
+    "options": [
+     "are",
+     "will",
+     "did",
+     "have"
+    ],
+    "answer": 1,
+    "exp": "will + V1 ใช้พยากรณ์ผลที่จะเกิดขึ้น (You will notice)"
+   },
+   {
+    "id": "z14-5",
+    "n": 5,
+    "options": [
+     "what",
+     "so",
+     "that",
+     "how"
+    ],
+    "answer": 3,
+    "exp": "surprised at how much... แปลว่า ประหลาดใจว่า...มากแค่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "z15",
+  "level": "B2",
+  "title": "The Last Train",
+  "text": "Lena had been waiting on the empty platform for nearly forty minutes when she finally realised that she had made a terrible mistake. She had read the timetable wrongly: the last train to Chiang Rai had {1} at nine o'clock, and it was already half past ten. She looked around nervously. The station was silent, and the only light came from a single lamp {2} flickered every few seconds. Her phone had no signal, and her battery was almost dead. She considered walking to the nearest village, but the road was dark and she had no idea how far it was. Just as she was starting to panic, she heard footsteps behind her. An old man with a thermos in his hand was {3} towards her. 'You look lost, young lady,' he said kindly. When she explained her situation, he laughed and told her not to worry. He was the station's night guard, and he {4} her to wait in his small office, where it was warm. 'My son drives a taxi,' he added, 'and he will take you home if you don't mind paying a little.' Lena had never felt so relieved. As she sat in the warm office, she made a promise to herself: {5} she travelled again, she would check every detail twice.",
+  "questions": [
+   {
+    "id": "z15-1",
+    "n": 1,
+    "options": [
+     "left",
+     "leave",
+     "leaving",
+     "leaves"
+    ],
+    "answer": 0,
+    "exp": "had + V3 (Past Perfect) ของ leave คือ left"
+   },
+   {
+    "id": "z15-2",
+    "n": 2,
+    "options": [
+     "who",
+     "what",
+     "that",
+     "whose"
+    ],
+    "answer": 2,
+    "exp": "that ใช้แทนสิ่งของ (a single lamp) และเป็นประธานของ flickered"
+   },
+   {
+    "id": "z15-3",
+    "n": 3,
+    "options": [
+     "walked",
+     "walks",
+     "to walk",
+     "walking"
+    ],
+    "answer": 3,
+    "exp": "was + V-ing (Past Continuous) บอกการกระทำที่กำลังเกิดขึ้น"
+   },
+   {
+    "id": "z15-4",
+    "n": 4,
+    "options": [
+     "suggested",
+     "invited",
+     "made",
+     "let"
+    ],
+    "answer": 1,
+    "exp": "invite + คน + to V1 ถูกหลักไวยากรณ์ ส่วน suggest/make/let ตามด้วย to ไม่ได้"
+   },
+   {
+    "id": "z15-5",
+    "n": 5,
+    "options": [
+     "Despite",
+     "Although",
+     "The next time",
+     "Whereas"
+    ],
+    "answer": 2,
+    "exp": "The next time + clause แปลว่า ครั้งหน้าที่... ใช้เป็นสันธานได้"
+   }
+  ]
+ },
+ {
+  "id": "z16",
+  "level": "A2",
+  "title": "Local Girl Wins Science Prize",
+  "text": "A 13-year-old girl from Chiang Mai has won first prize in a national science competition. Her name is Ploy, and she {1} a machine that cleans dirty water using sunlight. 'I got the idea when I saw a river near my school,' Ploy said. 'The water was so dirty that the children couldn't swim {2} it.' She worked on the project for six months and {3} many tests in her school laboratory. More than two hundred students took part, but only three received prizes. Ploy's teacher said that he was very proud of her. 'She is clever and very hard-working,' he said. Ploy will use the prize money {4} buy more equipment, and she hopes that her machine will help villages that {5} clean water.",
+  "questions": [
+   {
+    "id": "z16-1",
+    "n": 1,
+    "options": [
+     "invented",
+     "invent",
+     "inventing",
+     "to invent"
+    ],
+    "answer": 0,
+    "exp": "เล่าสิ่งที่ทำสำเร็จแล้ว ใช้ Past Simple: invented"
+   },
+   {
+    "id": "z16-2",
+    "n": 2,
+    "options": [
+     "in",
+     "on",
+     "at",
+     "by"
+    ],
+    "answer": 0,
+    "exp": "swim in the river แปลว่า ว่ายน้ำในแม่น้ำ"
+   },
+   {
+    "id": "z16-3",
+    "n": 3,
+    "options": [
+     "turned out",
+     "ran out",
+     "carried out",
+     "gave out"
+    ],
+    "answer": 2,
+    "exp": "carry out tests แปลว่า ทำการทดลอง (phrasal verb)"
+   },
+   {
+    "id": "z16-4",
+    "n": 4,
+    "options": [
+     "for",
+     "to",
+     "by",
+     "at"
+    ],
+    "answer": 1,
+    "exp": "ใช้ to + V1 บอกจุดประสงค์ (เพื่อซื้ออุปกรณ์)"
+   },
+   {
+    "id": "z16-5",
+    "n": 5,
+    "options": [
+     "miss",
+     "lose",
+     "fail",
+     "lack"
+    ],
+    "answer": 3,
+    "exp": "lack clean water แปลว่า ขาดน้ำสะอาด (lack + noun)"
+   }
+  ]
+ },
+ {
+  "id": "z17",
+  "level": "B1",
+  "title": "Elephants in Thailand",
+  "text": "The elephant is a national symbol of Thailand, and for centuries these animals have played an important role in the country's history. In the past, elephants {1} used to carry heavy logs through the forest, and they also took part in royal ceremonies and wars. Today, however, the number of working elephants {2} fallen sharply because most logging has been banned. Many owners could no longer afford to feed their animals, which eat up to 200 kilograms of food a day. As a result, several sanctuaries have been established where visitors can learn about elephants {3} harming them. Instead of riding on their backs, tourists feed and wash them under the guidance of trained staff. Some centres also have hospitals that treat injured animals, and the money from tickets is {4} to pay for medicine and food. Although the situation is slowly improving, wild elephants still face serious problems, particularly the loss of their natural habitat. Conservation groups are working hard to protect forests so that elephants can live safely, and they hope that local people will {5} part in these efforts.",
+  "questions": [
+   {
+    "id": "z17-1",
+    "n": 1,
+    "options": [
+     "was",
+     "did",
+     "were",
+     "got"
+    ],
+    "answer": 2,
+    "exp": "elephants เป็นพหูพจน์ และเป็น passive: were used to carry"
+   },
+   {
+    "id": "z17-2",
+    "n": 2,
+    "options": [
+     "has",
+     "have",
+     "is",
+     "was"
+    ],
+    "answer": 0,
+    "exp": "the number of + นาม ใช้กริยาเอกพจน์ has fallen (Present Perfect)"
+   },
+   {
+    "id": "z17-3",
+    "n": 3,
+    "options": [
+     "unless",
+     "despite",
+     "against",
+     "without"
+    ],
+    "answer": 3,
+    "exp": "without + V-ing แปลว่า โดยไม่... ตรงกับความหมาย (เรียนรู้โดยไม่ทำร้าย)"
+   },
+   {
+    "id": "z17-4",
+    "n": 4,
+    "options": [
+     "using",
+     "used",
+     "use",
+     "useful"
+    ],
+    "answer": 1,
+    "exp": "be used to + V1 แปลว่า ถูกนำไปใช้เพื่อ... (passive)"
+   },
+   {
+    "id": "z17-5",
+    "n": 5,
+    "options": [
+     "make",
+     "take",
+     "do",
+     "have"
+    ],
+    "answer": 1,
+    "exp": "take part in แปลว่า มีส่วนร่วมใน เป็น collocation"
+   }
+  ]
+ },
+ {
+  "id": "z18",
+  "level": "B2",
+  "title": "The Rise of Online Shopping",
+  "text": "Twenty years ago, most people bought their clothes, books and electronics in shops. Today, however, millions of customers prefer to shop online, and the habit shows {1} signs of slowing down. The main reason is convenience. With a few taps on a phone, shoppers can compare prices, read reviews and have their purchases delivered {2} their doors, often on the same day. Online stores can also offer lower prices because they do not have to pay rent for expensive buildings. Nevertheless, online shopping is not {3} its disadvantages. Because customers cannot touch or try on products, many items are returned, which increases costs and creates a great deal of packaging waste. In addition, small local shops, {4} cannot compete with giant websites, are closing in many towns. Some experts argue that governments should do more to support them. Others believe that traditional shops must {5} up with the times by offering unique services, such as personal advice or workshops, which a website cannot provide. Whatever the future holds, it is clear that the way we buy things has changed for good. Both shoppers and sellers will have to adapt, and the most successful businesses will probably be those that combine the best of the digital and the physical worlds.",
+  "questions": [
+   {
+    "id": "z18-1",
+    "n": 1,
+    "options": [
+     "not",
+     "none",
+     "neither",
+     "no"
+    ],
+    "answer": 3,
+    "exp": "show no signs of แปลว่า ไม่มีสัญญาณของ... no + noun"
+   },
+   {
+    "id": "z18-2",
+    "n": 2,
+    "options": [
+     "to",
+     "at",
+     "in",
+     "into"
+    ],
+    "answer": 0,
+    "exp": "delivered to their doors แปลว่า ส่งถึงประตูบ้าน to บอกปลายทาง"
+   },
+   {
+    "id": "z18-3",
+    "n": 3,
+    "options": [
+     "beyond",
+     "against",
+     "without",
+     "among"
+    ],
+    "answer": 2,
+    "exp": "not without its disadvantages เป็นสำนวน แปลว่า ก็มีข้อเสียอยู่เหมือนกัน"
+   },
+   {
+    "id": "z18-4",
+    "n": 4,
+    "options": [
+     "who",
+     "whose",
+     "what",
+     "which"
+    ],
+    "answer": 3,
+    "exp": "which ใช้แทนสิ่งของ (shops) ใน non-defining clause"
+   },
+   {
+    "id": "z18-5",
+    "n": 5,
+    "options": [
+     "come",
+     "keep",
+     "take",
+     "hold"
+    ],
+    "answer": 1,
+    "exp": "keep up with the times แปลว่า ตามให้ทันยุคสมัย (phrasal verb)"
+   }
+  ]
+ },
+ {
+  "id": "z19",
+  "level": "A2",
+  "title": "The Missing Homework",
+  "text": "On Tuesday morning, Max opened his school bag and found that his English homework was not {1}. He was sure he had finished it the night before. 'Where could it {2}?' he wondered. He looked under his desk, behind the door and even in the fridge, but he couldn't find it anywhere. Finally his little sister walked into the room, {3} a piece of paper in her hand. 'Is this yours?' she asked. 'I used it to draw a picture of our dog.' Max was angry, but he also laughed because the dog looked so funny. He had to do his homework again, and this time he put it in his bag {4} he finished it. 'I will never {5} my homework on the table again,' he promised.",
+  "questions": [
+   {
+    "id": "z19-1",
+    "n": 1,
+    "options": [
+     "their",
+     "they",
+     "there",
+     "then"
+    ],
+    "answer": 2,
+    "exp": "was not there แปลว่า ไม่อยู่ที่นั่น (there = adverb บอกสถานที่)"
+   },
+   {
+    "id": "z19-2",
+    "n": 2,
+    "options": [
+     "be",
+     "is",
+     "been",
+     "being"
+    ],
+    "answer": 0,
+    "exp": "could + V1 จึงต้องใช้ be"
+   },
+   {
+    "id": "z19-3",
+    "n": 3,
+    "options": [
+     "holding",
+     "held",
+     "holds",
+     "hold"
+    ],
+    "answer": 0,
+    "exp": "holding ... in her hand เป็น participle บอกการกระทำพร้อมกัน"
+   },
+   {
+    "id": "z19-4",
+    "n": 4,
+    "options": [
+     "even if",
+     "as long as",
+     "as soon as",
+     "in case"
+    ],
+    "answer": 2,
+    "exp": "as soon as he finished it แปลว่า ทันทีที่ทำเสร็จ"
+   },
+   {
+    "id": "z19-5",
+    "n": 5,
+    "options": [
+     "left",
+     "leave",
+     "leaving",
+     "to leave"
+    ],
+    "answer": 1,
+    "exp": "will never + V1 และ leave ... on the table แปลว่า วางทิ้งไว้บนโต๊ะ"
+   }
+  ]
+ },
+ {
+  "id": "z20",
+  "level": "B1",
+  "title": "Greetings from Phuket",
+  "text": "Hi Aom,\nGreetings from Phuket! We arrived here three days ago, and we're having a wonderful time. The hotel isn't very big, but it {1} a beautiful view of the sea, and the staff are really friendly. Yesterday we took a boat trip to a small island. The water was so clear {2} we could see colourful fish swimming under the boat. My brother tried snorkelling for the first time, and he liked it so much that he wants to do it every day. In the afternoon, we {3} on the beach until it started to rain. Fortunately, there was a lovely cafe nearby, so we went inside to wait. If the weather {4} better tomorrow, we're going to rent bicycles and explore the old town. I wish you {5} with us because you would enjoy the food market. Anyway, I must go now, because dinner is ready. Write soon and tell me how your holiday is going.\nLove,\nMali",
+  "questions": [
+   {
+    "id": "z20-1",
+    "n": 1,
+    "options": [
+     "holds",
+     "keeps",
+     "makes",
+     "has"
+    ],
+    "answer": 3,
+    "exp": "have a view of แปลว่า มีวิวของ... ประธาน it ใช้ has"
+   },
+   {
+    "id": "z20-2",
+    "n": 2,
+    "options": [
+     "which",
+     "what",
+     "that",
+     "as"
+    ],
+    "answer": 2,
+    "exp": "so + adjective + that + clause แปลว่า ...มากจนกระทั่ง..."
+   },
+   {
+    "id": "z20-3",
+    "n": 3,
+    "options": [
+     "were lying",
+     "lie",
+     "have lain",
+     "are lying"
+    ],
+    "answer": 0,
+    "exp": "เล่าเหตุการณ์ในอดีตที่กำลังดำเนินอยู่ก่อนฝนตก ใช้ Past Continuous"
+   },
+   {
+    "id": "z20-4",
+    "n": 4,
+    "options": [
+     "will be",
+     "would be",
+     "has been",
+     "is"
+    ],
+    "answer": 3,
+    "exp": "If-clause (Type 1) ใช้ Present Simple แม้พูดถึงอนาคต"
+   },
+   {
+    "id": "z20-5",
+    "n": 5,
+    "options": [
+     "are",
+     "were",
+     "will be",
+     "have been"
+    ],
+    "answer": 1,
+    "exp": "wish + Past Simple (were) ใช้แสดงความปรารถนาที่ไม่เป็นจริงในปัจจุบัน"
+   }
+  ]
+ }
+];
+
+</script>
+<script>
+window.EXAM_DATA = window.EXAM_DATA || {};
+window.EXAM_DATA.error = [
+  {"id":"e001","level":"B2","q":"By <u>the time</u> we <u>arrived</u>, the movie <u>already started</u> <u>and</u> we missed the beginning.","options":["A","B","C","D"],"answer":2,"exp":"เหตุการณ์ที่เกิดก่อนอีกเหตุการณ์ในอดีตใช้ Past Perfect: had already started"},
+  {"id":"e002","level":"B2","q":"<u>Seldom</u> <u>I have</u> <u>seen</u> <u>such</u> a beautiful view.","options":["A","B","C","D"],"answer":1,"exp":"Seldom ขึ้นต้นประโยคต้องกลับประธาน: have I seen"},
+  {"id":"e003","level":"A2","q":"I <u>didn't</u> <u>went</u> to school <u>because</u> <u>I</u> was sick.","options":["A","B","C","D"],"answer":1,"exp":"หลัง didn't ใช้ V ช่อง 1: didn't go"},
+  {"id":"e004","level":"A2","q":"I <u>am</u> <u>afraid</u> <u>to</u> <u>dogs</u> because one bit me.","options":["A","B","C","D"],"answer":2,"exp":"afraid of + นาม: afraid of dogs"},
+  {"id":"e005","level":"A2","q":"<u>My</u> sister is <u>more tall</u> <u>than</u> <u>me</u>.","options":["A","B","C","D"],"answer":1,"exp":"tall เป็นคำสั้น ใช้ taller (ไม่ใช้ more)"},
+  {"id":"e006","level":"B1","q":"<u>Despite</u> <u>of</u> <u>the</u> rain, we <u>enjoyed</u> the trip.","options":["A","B","C","D"],"answer":1,"exp":"despite ไม่ตามด้วย of (in spite of จึงมี of)"},
+  {"id":"e007","level":"B1","q":"She said she <u>will</u> <u>come</u> <u>to</u> <u>my</u> party.","options":["A","B","C","D"],"answer":0,"exp":"Reported speech ย้อนกาล will → would"},
+  {"id":"e008","level":"A2","q":"I'm <u>interested</u> <u>on</u> <u>science</u> <u>and</u> math.","options":["A","B","C","D"],"answer":1,"exp":"interested in (สนใจใน...)"},
+  {"id":"e009","level":"B1","q":"The man <u>who</u> <u>car</u> <u>was</u> stolen <u>called</u> the police.","options":["A","B","C","D"],"answer":0,"exp":"แสดงความเป็นเจ้าของใช้ whose: The man whose car..."},
+  {"id":"e010","level":"A2","q":"The children <u>was</u> <u>playing</u> <u>in</u> <u>the</u> garden.","options":["A","B","C","D"],"answer":0,"exp":"children เป็นพหูพจน์ ใช้ were"},
+  {"id":"e011","level":"B2","q":"<u>Unless</u> you <u>don't</u> <u>study</u> hard, you <u>will</u> fail the exam.","options":["A","B","C","D"],"answer":1,"exp":"Unless = if not อยู่แล้ว ไม่ต้องใช้ negative ซ้ำ: Unless you study"},
+  {"id":"e012","level":"B1","q":"<u>Neither</u> Tom <u>nor</u> his friends <u>was</u> at <u>the</u> party.","options":["A","B","C","D"],"answer":2,"exp":"Neither...nor กริยาตามนามที่อยู่ใกล้สุด (friends): were"},
+  {"id":"e013","level":"B2","q":"<u>Scarcely</u> had <u>she</u> sat down <u>than</u> the phone <u>rang</u>.","options":["A","B","C","D"],"answer":2,"exp":"Scarcely/Hardly ... when (ไม่ใช้ than)"},
+  {"id":"e014","level":"B1","q":"He <u>asked</u> <u>me</u> <u>what</u> <u>was my name</u>.","options":["A","B","C","D"],"answer":3,"exp":"Indirect question ใช้ลำดับประโยคบอกเล่า: what my name was"},
+  {"id":"e015","level":"B2","q":"<u>Because</u> <u>of</u> he <u>was</u> late, he <u>missed</u> the bus.","options":["A","B","C","D"],"answer":1,"exp":"because of + นาม, because + ประโยค: Because he was late"},
+  {"id":"e016","level":"A2","q":"She wasn't <u>enough tall</u> <u>to</u> <u>reach</u> <u>the</u> shelf.","options":["A","B","C","D"],"answer":0,"exp":"enough วางหลังคุณศัพท์: tall enough"},
+  {"id":"e017","level":"A2","q":"He <u>has</u> <u>lived</u> in Chiang Mai <u>since</u> <u>three years</u>.","options":["A","B","C","D"],"answer":2,"exp":"since + จุดเวลา, for + ช่วงเวลา: for three years"},
+  {"id":"e018","level":"B2","q":"<u>Only</u> when I <u>got</u> home <u>I realised</u> I had <u>left</u> my phone.","options":["A","B","C","D"],"answer":2,"exp":"Only when ขึ้นต้นประโยคต้องกลับประธาน: did I realise"},
+  {"id":"e019","level":"A1","q":"They <u>are</u> <u>play</u> <u>in</u> <u>the</u> park.","options":["A","B","C","D"],"answer":1,"exp":"are + V-ing: are playing"},
+  {"id":"e020","level":"A2","q":"I <u>was</u> <u>born</u> <u>on</u> <u>1998</u>.","options":["A","B","C","D"],"answer":2,"exp":"ปี ค.ศ. ใช้ in: in 1998"},
+  {"id":"e021","level":"B1","q":"I wish I <u>have</u> <u>more</u> <u>free</u> <u>time</u>.","options":["A","B","C","D"],"answer":0,"exp":"wish (เรื่องปัจจุบันที่ตรงข้ามความจริง) ใช้ Past: I wish I had"},
+  {"id":"e022","level":"A2","q":"<u>How</u> <u>much</u> <u>students</u> are <u>there</u> in your class?","options":["A","B","C","D"],"answer":1,"exp":"students เป็นนามนับได้ ใช้ How many"},
+  {"id":"e023","level":"B2","q":"She <u>is</u> <u>one</u> <u>of</u> the best <u>student</u> in the school.","options":["A","B","C","D"],"answer":3,"exp":"one of the + นามพหูพจน์: students"},
+  {"id":"e024","level":"A1","q":"I have <u>two</u> <u>brother</u> and <u>one</u> <u>sister</u>.","options":["A","B","C","D"],"answer":1,"exp":"two ต้องตามด้วยนามพหูพจน์ ต้องเป็น brothers"},
+  {"id":"e025","level":"A2","q":"She <u>asked</u> <u>me</u> <u>to</u> <u>helping</u> her.","options":["A","B","C","D"],"answer":3,"exp":"ask someone to + V ช่อง 1: to help"},
+  {"id":"e026","level":"B1","q":"<u>Both</u> Tom <u>and</u> Anna <u>is</u> good <u>at</u> math.","options":["A","B","C","D"],"answer":2,"exp":"Both ... and = สองคน ใช้ are"},
+  {"id":"e027","level":"B2","q":"<u>Had</u> I known about the delay, I <u>will</u> <u>have</u> <u>taken</u> another train.","options":["A","B","C","D"],"answer":1,"exp":"Third conditional (แบบกลับประธาน): would have taken"},
+  {"id":"e028","level":"B1","q":"The news <u>are</u> <u>very</u> <u>surprising</u> <u>to us</u>.","options":["A","B","C","D"],"answer":0,"exp":"news เป็นนามนับไม่ได้ ใช้ is"},
+  {"id":"e029","level":"A2","q":"We <u>were</u> <u>watching</u> TV when the phone <u>ring</u> <u>suddenly</u>.","options":["A","B","C","D"],"answer":2,"exp":"เหตุการณ์สั้นที่แทรกเข้ามาใช้ Past Simple: rang"},
+  {"id":"e030","level":"B1","q":"I <u>am living</u> <u>in</u> Bangkok <u>since</u> <u>2015</u>.","options":["A","B","C","D"],"answer":0,"exp":"since + จุดเวลา ใช้ Present Perfect: have lived"},
+  {"id":"e031","level":"A2","q":"He <u>drove</u> <u>careless</u>, so he <u>had</u> <u>an</u> accident.","options":["A","B","C","D"],"answer":1,"exp":"ขยายกริยา drove ต้องใช้ adverb: carelessly"},
+  {"id":"e032","level":"A1","q":"We <u>have</u> lunch <u>in</u> <u>twelve</u> <u>o'clock</u>.","options":["A","B","C","D"],"answer":1,"exp":"บอกเวลาที่เจาะจงใช้ at: at twelve o'clock"},
+  {"id":"e033","level":"B2","q":"He <u>has</u> <u>difficulty</u> <u>to concentrate</u> <u>in</u> noisy rooms.","options":["A","B","C","D"],"answer":2,"exp":"have difficulty + V-ing: concentrating"},
+  {"id":"e034","level":"B2","q":"He <u>was</u> <u>made</u> <u>pay</u> <u>for</u> the damage.","options":["A","B","C","D"],"answer":2,"exp":"Passive ของ make ต้องมี to: was made to pay"},
+  {"id":"e035","level":"A2","q":"It was <u>so</u> <u>a</u> <u>difficult</u> <u>test</u> that nobody finished.","options":["A","B","C","D"],"answer":0,"exp":"so + adj แต่ such + a + adj + noun: such a difficult test"},
+  {"id":"e036","level":"A1","q":"How <u>many</u> <u>water</u> <u>do</u> you <u>drink</u> every day?","options":["A","B","C","D"],"answer":0,"exp":"water เป็นนามนับไม่ได้ ต้องใช้ How much"},
+  {"id":"e037","level":"A1","q":"She <u>go</u> <u>to</u> school <u>by</u> <u>bus</u>.","options":["A","B","C","D"],"answer":0,"exp":"She เป็นประธานเอกพจน์ ต้องใช้ goes"},
+  {"id":"e038","level":"B1","q":"I <u>have</u> never <u>eat</u> <u>sushi</u> <u>before</u>.","options":["A","B","C","D"],"answer":1,"exp":"have + V ช่อง 3: have never eaten"},
+  {"id":"e039","level":"B1","q":"The book <u>which</u> <u>I</u> <u>bought</u> <u>it</u> yesterday is interesting.","options":["A","B","C","D"],"answer":3,"exp":"which ทำหน้าที่เป็นกรรมแล้ว ไม่ต้องมี it ซ้ำ"},
+  {"id":"e040","level":"B2","q":"The photographer <u>asked</u> <u>us</u> <u>not</u> <u>moving</u>.","options":["A","B","C","D"],"answer":3,"exp":"ask someone not to + V: not to move"},
+  {"id":"e041","level":"A2","q":"My mother <u>cooks</u> <u>delicious</u> <u>food</u> <u>for we</u>.","options":["A","B","C","D"],"answer":3,"exp":"หลัง preposition ใช้ object pronoun: for us"},
+  {"id":"e042","level":"A2","q":"There <u>aren't</u> <u>some</u> <u>apples</u> <u>left</u>.","options":["A","B","C","D"],"answer":1,"exp":"ประโยคปฏิเสธใช้ any ไม่ใช่ some"},
+  {"id":"e043","level":"A1","q":"Yesterday I <u>go</u> to the market <u>with</u> <u>my</u> <u>mother</u>.","options":["A","B","C","D"],"answer":0,"exp":"Yesterday บอกอดีต ต้องใช้ went"},
+  {"id":"e044","level":"A1","q":"<u>This</u> is <u>an</u> apple. <u>It</u> <u>are</u> red.","options":["A","B","C","D"],"answer":3,"exp":"It ใช้กับ is: It is red"},
+  {"id":"e045","level":"B1","q":"There <u>is</u> <u>a few</u> <u>water</u> left <u>in</u> the bottle.","options":["A","B","C","D"],"answer":1,"exp":"water นับไม่ได้ ใช้ a little"},
+  {"id":"e046","level":"B1","q":"My brother <u>suggested</u> <u>me</u> <u>to</u> <u>study</u> abroad.","options":["A","B","C","D"],"answer":0,"exp":"suggest ไม่ใช้โครงสร้าง suggest + O + to V (ใช้ advised/encouraged me to study)"},
+  {"id":"e047","level":"B2","q":"He <u>denied</u> <u>to have</u> <u>stolen</u> <u>the</u> money.","options":["A","B","C","D"],"answer":1,"exp":"deny + V-ing: denied having stolen"},
+  {"id":"e048","level":"A2","q":"She <u>doesn't</u> <u>has</u> <u>any</u> <u>brothers</u>.","options":["A","B","C","D"],"answer":1,"exp":"หลัง doesn't ใช้ V ช่อง 1: doesn't have"},
+  {"id":"e049","level":"B1","q":"We <u>are</u> <u>going</u> <u>to</u> <u>visiting</u> our grandparents.","options":["A","B","C","D"],"answer":3,"exp":"be going to + V ช่อง 1: going to visit"},
+  {"id":"e050","level":"B2","q":"The <u>amount</u> of <u>people</u> <u>who</u> <u>use</u> bicycles is growing.","options":["A","B","C","D"],"answer":0,"exp":"people นับได้ ใช้ the number of"},
+  {"id":"e051","level":"B2","q":"I <u>would</u> <u>rather</u> you <u>don't</u> <u>smoke</u> here.","options":["A","B","C","D"],"answer":2,"exp":"would rather + S + Past Simple: didn't smoke"},
+  {"id":"e052","level":"B2","q":"<u>Not only</u> <u>he forgot</u> the keys <u>but</u> he <u>also</u> lost his wallet.","options":["A","B","C","D"],"answer":1,"exp":"Not only ขึ้นต้นประโยคต้องกลับประธาน: did he forget"},
+  {"id":"e053","level":"A2","q":"We <u>need</u> <u>some</u> <u>informations</u> <u>about</u> the trip.","options":["A","B","C","D"],"answer":2,"exp":"information เป็นนามนับไม่ได้ ไม่เติม s"},
+  {"id":"e054","level":"A1","q":"<u>Is</u> <u>there</u> <u>any</u> <u>milks</u> in the fridge?","options":["A","B","C","D"],"answer":3,"exp":"milk เป็นนามนับไม่ได้ ไม่เติม s"},
+  {"id":"e055","level":"A2","q":"My <u>friends</u> <u>and</u> I <u>is</u> going to <u>the</u> cinema.","options":["A","B","C","D"],"answer":2,"exp":"friends and I เป็นพหูพจน์ ใช้ are"},
+  {"id":"e056","level":"A1","q":"<u>What</u> <u>time</u> <u>do</u> <u>he</u> get up?","options":["A","B","C","D"],"answer":2,"exp":"he เป็นเอกพจน์ ต้องใช้ does: What time does he get up?"},
+  {"id":"e057","level":"B1","q":"The window <u>was</u> <u>broke</u> <u>by</u> <u>the</u> storm.","options":["A","B","C","D"],"answer":1,"exp":"Passive: was + V3 = was broken"},
+  {"id":"e058","level":"A2","q":"We <u>must</u> <u>to</u> <u>wear</u> a uniform <u>at</u> school.","options":["A","B","C","D"],"answer":1,"exp":"หลัง modal verb (must) ไม่ใช้ to: must wear"},
+  {"id":"e059","level":"B1","q":"She is <u>used</u> <u>to</u> <u>get</u> up <u>early</u> every day.","options":["A","B","C","D"],"answer":2,"exp":"be used to + V-ing: used to getting up"},
+  {"id":"e060","level":"A1","q":"She is <u>my</u> <u>friend</u>. <u>Her</u> name <u>are</u> Mali.","options":["A","B","C","D"],"answer":3,"exp":"name เป็นเอกพจน์ ต้องใช้ is"},
+  {"id":"e061","level":"A1","q":"She <u>can</u> <u>swims</u> <u>very</u> <u>well</u>.","options":["A","B","C","D"],"answer":1,"exp":"หลัง modal verb (can) ใช้ V ช่อง 1 ไม่เติม s: can swim"},
+  {"id":"e062","level":"B1","q":"I <u>am agree</u> <u>with</u> <u>you</u> <u>completely</u>.","options":["A","B","C","D"],"answer":0,"exp":"agree เป็นกริยาแท้ ไม่ต้องมี be: I agree"},
+  {"id":"e063","level":"A2","q":"She <u>is</u> good <u>at</u> <u>sing</u> <u>English</u> songs.","options":["A","B","C","D"],"answer":2,"exp":"หลัง preposition ใช้ V-ing: good at singing"},
+  {"id":"e064","level":"B1","q":"The <u>girl</u> <u>whom</u> <u>sits</u> next to me <u>is</u> my cousin.","options":["A","B","C","D"],"answer":1,"exp":"ทำหน้าที่ประธานของ sits ต้องใช้ who"},
+  {"id":"e065","level":"B1","q":"I'll call you <u>as</u> <u>soon</u> <u>as</u> <u>I will arrive</u>.","options":["A","B","C","D"],"answer":3,"exp":"หลัง as soon as ใช้ Present Simple แทนอนาคต: as soon as I arrive"},
+  {"id":"e066","level":"A1","q":"<u>My</u> brother <u>is</u> <u>a</u> <u>engineer</u> in Bangkok.","options":["A","B","C","D"],"answer":2,"exp":"engineer ขึ้นต้นด้วยเสียงสระ ต้องใช้ an engineer"},
+  {"id":"e067","level":"A2","q":"He <u>runs</u> <u>more fast</u> <u>than</u> <u>his</u> brother.","options":["A","B","C","D"],"answer":1,"exp":"fast เป็นคำสั้น ใช้ faster"},
+  {"id":"e068","level":"A2","q":"<u>I</u> <u>usually am</u> late <u>for</u> school <u>on Mondays</u>.","options":["A","B","C","D"],"answer":1,"exp":"adverb of frequency วางหลัง be: am usually"},
+  {"id":"e069","level":"A1","q":"There <u>is</u> <u>three</u> <u>books</u> on <u>the</u> table.","options":["A","B","C","D"],"answer":0,"exp":"books เป็นพหูพจน์ ต้องใช้ There are"},
+  {"id":"e070","level":"B1","q":"<u>Each</u> of the students <u>have</u> <u>to</u> <u>bring</u> a project.","options":["A","B","C","D"],"answer":1,"exp":"each ใช้กับกริยาเอกพจน์: has to bring"},
+  {"id":"e071","level":"B1","q":"The students <u>who</u> <u>was</u> late <u>were</u> <u>punished</u>.","options":["A","B","C","D"],"answer":1,"exp":"students เป็นพหูพจน์: who were late"},
+  {"id":"e072","level":"B2","q":"The <u>majority</u> of the <u>teachers</u> <u>agrees</u> <u>with</u> the new policy.","options":["A","B","C","D"],"answer":2,"exp":"teachers เป็นพหูพจน์ ใช้ agree"},
+  {"id":"e073","level":"B1","q":"He is <u>such</u> <u>tall</u> <u>that</u> he can touch the ceiling <u>easily</u>.","options":["A","B","C","D"],"answer":0,"exp":"so + adj + that: so tall that (such ต้องตามด้วยนาม)"},
+  {"id":"e074","level":"B1","q":"The <u>number</u> of students <u>have</u> <u>increased</u> <u>recently</u>.","options":["A","B","C","D"],"answer":1,"exp":"the number of + นาม ใช้กริยาเอกพจน์: has increased"},
+  {"id":"e075","level":"A2","q":"<u>I</u> <u>have been</u> <u>to</u> Japan <u>last year</u>.","options":["A","B","C","D"],"answer":1,"exp":"last year บอกอดีตชัดเจน ต้องใช้ Past Simple: went"},
+  {"id":"e076","level":"B1","q":"He <u>suggested</u> <u>to go</u> <u>to</u> the <u>beach</u>.","options":["A","B","C","D"],"answer":1,"exp":"suggest + V-ing: suggested going"},
+  {"id":"e077","level":"B1","q":"<u>Although</u> he was tired, <u>but</u> he <u>kept</u> <u>working</u>.","options":["A","B","C","D"],"answer":1,"exp":"although กับ but ไม่ใช้คู่กันในประโยคเดียว"},
+  {"id":"e078","level":"A2","q":"<u>This</u> is <u>the</u> <u>most good</u> film <u>I've</u> ever seen.","options":["A","B","C","D"],"answer":2,"exp":"good → better → best จึงเป็น the best film"},
+  {"id":"e079","level":"B1","q":"He <u>made</u> <u>me</u> <u>to laugh</u> <u>a lot</u>.","options":["A","B","C","D"],"answer":2,"exp":"make + O + V ช่อง 1 ไม่มี to: made me laugh"},
+  {"id":"e080","level":"B1","q":"She <u>has</u> <u>been</u> <u>teach</u> English <u>for</u> ten years.","options":["A","B","C","D"],"answer":2,"exp":"Present Perfect Continuous: has been teaching"},
+  {"id":"e081","level":"B2","q":"It's <u>high</u> <u>time</u> we <u>leave</u> <u>for</u> the airport.","options":["A","B","C","D"],"answer":2,"exp":"It's high time + S + Past Simple: left"},
+  {"id":"e082","level":"B1","q":"I'd rather <u>stay</u> home <u>than</u> <u>to go</u> out <u>tonight</u>.","options":["A","B","C","D"],"answer":2,"exp":"would rather ... than + V ช่อง 1 ไม่มี to: than go"},
+  {"id":"e083","level":"A2","q":"There <u>is</u> <u>a lot of</u> <u>people</u> at <u>the</u> market.","options":["A","B","C","D"],"answer":0,"exp":"people เป็นพหูพจน์ ใช้ There are"},
+  {"id":"e084","level":"A2","q":"He <u>enjoys</u> <u>to watch</u> <u>movies</u> on <u>weekends</u>.","options":["A","B","C","D"],"answer":1,"exp":"enjoy + V-ing: enjoys watching"},
+  {"id":"e085","level":"B2","q":"The athlete <u>who</u> <u>won</u> the race <u>were</u> <u>awarded</u> a medal.","options":["A","B","C","D"],"answer":2,"exp":"athlete เป็นเอกพจน์: was awarded"},
+  {"id":"e086","level":"B1","q":"<u>The</u> meeting <u>was</u> <u>put off</u> <u>because of</u> it rained.","options":["A","B","C","D"],"answer":3,"exp":"because of + นาม, because + ประโยค: because it rained"},
+  {"id":"e087","level":"B1","q":"<u>Despite</u> he was ill, he <u>went</u> <u>to</u> <u>work</u>.","options":["A","B","C","D"],"answer":0,"exp":"despite + นาม/V-ing แต่ตามด้วยประโยคใช้ although"},
+  {"id":"e088","level":"B1","q":"If it <u>will rain</u> tomorrow, we <u>will</u> <u>stay</u> <u>at home</u>.","options":["A","B","C","D"],"answer":0,"exp":"if-clause (Type 1) ใช้ Present Simple: If it rains"},
+  {"id":"e089","level":"A2","q":"She <u>speaks</u> English <u>very</u> <u>good</u> and <u>French</u>.","options":["A","B","C","D"],"answer":2,"exp":"ขยายกริยา speaks ต้องใช้ adverb: very well"},
+  {"id":"e090","level":"A2","q":"I'm <u>looking</u> <u>forward</u> <u>to</u> <u>see</u> you.","options":["A","B","C","D"],"answer":3,"exp":"look forward to + V-ing: seeing"},
+  {"id":"e091","level":"B1","q":"You <u>had</u> <u>better</u> <u>to see</u> a doctor <u>today</u>.","options":["A","B","C","D"],"answer":2,"exp":"had better + V ช่อง 1 ไม่มี to: had better see"},
+  {"id":"e092","level":"A2","q":"<u>Do</u> you <u>know</u> <u>where is</u> <u>the library</u>?","options":["A","B","C","D"],"answer":2,"exp":"คำถามแฝงใช้ลำดับประโยคบอกเล่า: where the library is"},
+  {"id":"e093","level":"B2","q":"If I <u>were</u> you, I <u>will</u> <u>accept</u> <u>the</u> offer.","options":["A","B","C","D"],"answer":1,"exp":"Second conditional: would accept"},
+  {"id":"e094","level":"B2","q":"The <u>suspect</u> <u>was</u> <u>said</u> <u>being</u> in the building.","options":["A","B","C","D"],"answer":3,"exp":"Passive รูป was said to be: ใช้ to + V ไม่ใช่ V-ing"},
+  {"id":"e095","level":"A2","q":"He is <u>the</u> <u>taller</u> <u>student</u> <u>in</u> our class.","options":["A","B","C","D"],"answer":1,"exp":"the + superlative: the tallest"},
+  {"id":"e096","level":"A1","q":"I <u>like</u> <u>play</u> <u>football</u> <u>after</u> school.","options":["A","B","C","D"],"answer":1,"exp":"หลัง like ใช้ V-ing หรือ to V: like playing / like to play"},
+  {"id":"e097","level":"B1","q":"The <u>more</u> you practise, <u>better</u> you <u>will</u> <u>become</u>.","options":["A","B","C","D"],"answer":1,"exp":"The + comparative, the + comparative: the better"},
+  {"id":"e098","level":"A1","q":"Mark <u>don't</u> <u>like</u> <u>milk</u> <u>very</u> much.","options":["A","B","C","D"],"answer":0,"exp":"Mark เป็นเอกพจน์ ต้องใช้ doesn't"},
+  {"id":"e099","level":"B1","q":"She <u>was</u> <u>tired</u>, <u>so</u> she <u>doesn't</u> go out.","options":["A","B","C","D"],"answer":3,"exp":"เหตุการณ์ในอดีต ใช้ didn't"},
+  {"id":"e100","level":"B1","q":"She <u>is</u> <u>interesting</u> <u>in</u> <u>learning</u> Korean.","options":["A","B","C","D"],"answer":1,"exp":"interested = รู้สึกสนใจ (คนเป็นผู้รู้สึก), interesting = น่าสนใจ"}
+];
+
+</script>
 <script>
 (function(){
 'use strict';
 /* ---------- config ---------- */
 const CATS={
-  conversation:{name:'Conversation',th:'บทสนทนา',icon:'💬',time:30,desc:'เลือกประโยคตอบ/เติมบทสนทนาให้เหมาะสม',passage:false},
-  reading:{name:'Reading',th:'อ่านจับใจความ',icon:'📖',time:60,desc:'อ่านบทความสั้น ตอบคำถามจับใจความ รายละเอียด คำศัพท์ในบริบท',passage:true},
-  cloze:{name:'Cloze',th:'เติมคำในบทความ',icon:'🧩',time:40,desc:'เติมคำในช่องว่างของบทความ (ไวยากรณ์ + คำศัพท์)',passage:true},
-  error:{name:'Error',th:'หาข้อผิดพลาด',icon:'🔍',time:35,desc:'หาส่วนที่ผิดไวยากรณ์ในประโยค (A–D)',passage:false}
+  conversation:{name:'Conversation',th:'บทสนทนา',icon:'💬',time:30,desc:'เลือกประโยคตอบ/เติมบทสนทนาให้เหมาะสม',passage:false,ink:'#2447d6'},
+  reading:{name:'Reading',th:'อ่านจับใจความ',icon:'📖',time:60,desc:'อ่านบทความสั้น ตอบคำถามจับใจความ รายละเอียด คำศัพท์ในบริบท',passage:true,ink:'#0a8f7a'},
+  cloze:{name:'Cloze',th:'เติมคำในบทความ',icon:'🧩',time:40,desc:'เติมคำในช่องว่างของบทความ (ไวยากรณ์ + คำศัพท์)',passage:true,ink:'#7b3fc4'},
+  error:{name:'Error',th:'หาข้อผิดพลาด',icon:'🔍',time:35,desc:'หาส่วนที่ผิดไวยากรณ์ในประโยค (A–D)',passage:false,ink:'#d9480f'}
 };
 const LEVELS=['A1','A2','B1','B2'];
 const L=['A','B','C','D'];
@@ -237,7 +3203,7 @@ function viewHome(){
   }
   const cards=Object.keys(CATS).map(c=>{
     const k=CATS[c],s=catStats(c),pct=s.total?Math.round(s.done/s.total*100):0;
-    return '<div class="card"><div class="cat-ico">'+k.icon+'</div><h3>'+k.name+' <span class="sub">· '+k.th+'</span></h3>'+
+    return '<div class="card book" style="--ink:'+k.ink+'"><div class="cat-ico">'+k.icon+'</div><h3>'+k.name+' <span class="sub">· '+k.th+'</span></h3>'+
       '<div class="sub">'+k.desc+'</div>'+
       '<div class="stat"><span>คลัง <b>'+s.total+'</b> ข้อ</span><span>ทำแล้ว <b>'+s.done+'</b></span><span>ถูก <b>'+(s.done?Math.round(s.ok/s.done*100):0)+'%</b></span><span>สอบจำลองดีที่สุด <b>'+(s.best==null?'-':s.best+'%')+'</b></span></div>'+
       '<div class="bar"><i style="width:'+pct+'%"></i></div><div class="row" style="margin-top:14px">'+
@@ -245,7 +3211,9 @@ function viewHome(){
       '<a class="btn" href="#/practice/'+c+'">ฝึกทำทีละข้อ</a>'+
       '<a class="btn" href="#/keys/'+c+'">เฉลยทั้งหมด</a></div></div>';
   }).join('');
-  setView('<h1>ฝึกข้อสอบภาษาอังกฤษสอบเข้า</h1><p class="sub">ระดับ A1–B2 · 4 หมวด หมวดละ 100 ข้อ · สุ่มสอบจำลองครั้งละ 50 ข้อ พร้อมจับเวลา · ผลและความคืบหน้าเก็บในเบราว์เซอร์ของคุณ</p>'+resume+'<div class="grid">'+cards+'</div>'+
+  const fills=[2,0,3,1,2],rd=[null,null,1,null,null];
+  const sheet='<div class="sheet"><div class="st"><span>Answer sheet</span><span>A1–B2</span></div>'+fills.map((f,i)=>'<div class="omr"><b>'+(i+1)+'</b>'+L.map((x,j)=>'<i class="'+(j===f?'f':'')+'">'+x+'</i>').join('')+'</div>').join('')+'</div>';
+  setView('<div class="hero"><div><h1>ฝึกข้อสอบเข้า<br>ภาษาอังกฤษ A1–B2</h1><p class="sub">คลังข้อสอบ 400 ข้อ 4 หมวด สุ่มชุดสอบจริงครั้งละ 50 ข้อ จับเวลา เฉลยพร้อมคำอธิบายภาษาไทย ผลและความคืบหน้าเก็บไว้ในเบราว์เซอร์ของคุณ</p></div>'+sheet+'</div>'+resume+'<div class="grid">'+cards+'</div>'+
     '<p class="sub" style="margin-top:28px">ข้อสอบทั้งหมดเขียนขึ้นใหม่เพื่อการฝึก โดยอิงรูปแบบข้อสอบเข้าทั่วไป ไม่ใช่ข้อสอบจริงของโรงเรียนใด</p>');
 }
 function viewCat(c){
@@ -364,7 +3332,7 @@ function viewExam(){
   if(!ACTIVE||ACTIVE.done){location.hash='#/';return}
   const a=ACTIVE,it=BYID[a.ids[a.cur]],k=CATS[a.cat];
   const answered=Object.keys(a.answers).length;
-  const nav='<div class="navbox card"><b>ข้อสอบ ('+answered+'/'+a.ids.length+')</b><div class="navg" style="margin-top:8px">'+a.ids.map((id,i)=>'<button data-act="goto" data-i="'+i+'" class="'+(a.answers[id]!=null?'ans ':'')+(i===a.cur?'cur ':'')+(a.flags[id]?'flag':'')+'">'+(i+1)+'</button>').join('')+'</div><div class="legend">สีน้ำเงินอ่อน = ตอบแล้ว · ⚑ = ติดธง</div></div>';
+  const nav='<div class="navbox card"><b>ข้อสอบ ('+answered+'/'+a.ids.length+')</b><div class="navg" style="margin-top:8px">'+a.ids.map((id,i)=>'<button data-act="goto" data-i="'+i+'" class="'+(a.answers[id]!=null?'ans ':'')+(i===a.cur?'cur ':'')+(a.flags[id]?'flag':'')+'">'+(i+1)+'</button>').join('')+'</div><div class="legend">วงกลมสีเข้ม = ตอบแล้ว · ⚑ = ติดธง</div></div>';
   let pane;
   if(a.paused){pane='<div class="card pause"><div class="big">⏸</div><h2>พักการสอบ</h2><p class="sub">เวลาหยุดนับ เนื้อหาข้อสอบถูกซ่อนไว้</p><button class="btn pri" data-act="resume">▶ ทำต่อ</button></div>'}
   else{
